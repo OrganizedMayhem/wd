@@ -92,6 +92,10 @@ wd rm myproject
 wd show
 ```
 
+## Configuration
+
+Warp points are stored in `~/.warprc`, one `name:path` per line. Paths may start with `~`, so a file from the original zsh plugin works as is, and `.warprc` can be a symlink into a dotfiles repository.
+
 ## Commands
 
 - `add [point]`: Adds the current working directory to your warp points, replacing an existing point with the same name.
@@ -101,7 +105,7 @@ wd show
 - `open <point>`: Open the warp point in the default file explorer.
 - `ls <point>`: List files in the target warp point (without warping).
 - `path <point>`: Show the path of a warp point.
-- `clean`: Remove warp points that no longer exist.
+- `clean`: Remove warp points whose directories no longer exist, and print each one. Use `--dry-run` (`-n`) to see what would be removed first.
 
 ## Credits
 
