@@ -187,8 +187,17 @@ func TestCleanVerbRemovesMissingWarpPoints(t *testing.T) {
 	missing := filepath.Join(home, "does-not-exist")
 	writeWarpConfig(t, home, "live:"+target+"\nstale:"+missing+"\n")
 
-	if got, want := runWD(t, invocation{home: home}, "clean"), "Cleaned warp points.\n"; got != want {
+	if got, want := runWD(t, invocation{home: home}, "clean", "--dry-run"), fmt.Sprintf("Would remove warp point 'stale' to '%s'\n", missing); got != want {
+		t.Errorf("clean --dry-run output = %q, want %q", got, want)
+	}
+	if got, want := runWD(t, invocation{home: home}, "list"), "live:"+target+"\nstale:"+missing+"\n"; got != want {
+		t.Errorf("list after clean --dry-run = %q, want %q", got, want)
+	}
+	if got, want := runWD(t, invocation{home: home}, "clean"), fmt.Sprintf("Removed warp point 'stale' to '%s'\n", missing); got != want {
 		t.Errorf("clean output = %q, want %q", got, want)
+	}
+	if got, want := runWD(t, invocation{home: home}, "clean"), "No warp points to clean.\n"; got != want {
+		t.Errorf("second clean output = %q, want %q", got, want)
 	}
 
 	contents, err := os.ReadFile(filepath.Join(home, ".warprc"))
@@ -197,6 +206,37 @@ func TestCleanVerbRemovesMissingWarpPoints(t *testing.T) {
 	}
 	if got, want := string(contents), "live:"+target+"\n"; got != want {
 		t.Errorf("cleaned config = %q, want %q", got, want)
+	}
+}
+
+func TestHomeRelativeWarpPoints(t *testing.T) {
+	home := tempDir(t)
+	target := filepath.Join(home, "project")
+	if err := os.Mkdir(target, 0o755); err != nil {
+		t.Fatal(err)
+	}
+	config := "home:~\nproject:~/project\n"
+	writeWarpConfig(t, home, config)
+	test := invocation{home: home, dir: target}
+
+	if got, want := runWD(t, test, "project"), target+"\n"; got != want {
+		t.Errorf("warp output = %q, want %q", got, want)
+	}
+	if got, want := runWD(t, test, "path", "home"), home+"\n"; got != want {
+		t.Errorf("path output = %q, want %q", got, want)
+	}
+	if got, want := runWD(t, test, "show"), "Warp points for current directory: project\n"; got != want {
+		t.Errorf("show output = %q, want %q", got, want)
+	}
+	if got, want := runWD(t, test, "clean"), "No warp points to clean.\n"; got != want {
+		t.Errorf("clean output = %q, want %q", got, want)
+	}
+
+	// Rewriting the config keeps the paths portable.
+	runWD(t, test, "add", "project")
+	runWD(t, test, "add", "extra")
+	if got, want := runWD(t, test, "list"), config+"extra:"+target+"\n"; got != want {
+		t.Errorf("list after add = %q, want %q", got, want)
 	}
 }
 
