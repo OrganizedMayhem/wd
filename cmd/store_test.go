@@ -77,7 +77,7 @@ func TestStoreRemoveAndCleanWriteConsistentConfig(t *testing.T) {
 	}); err != nil {
 		t.Fatal(err)
 	}
-	if err := store.Clean(); err != nil {
+	if _, err := store.Clean(false); err != nil {
 		t.Fatal(err)
 	}
 	if err := store.Remove("live"); err != nil {
@@ -90,5 +90,53 @@ func TestStoreRemoveAndCleanWriteConsistentConfig(t *testing.T) {
 	}
 	if got := string(contents); got != "" {
 		t.Errorf("config after clean and remove = %q, want empty config", got)
+	}
+}
+
+func TestStoreSaveKeepsSymlinkedConfig(t *testing.T) {
+	for _, test := range []struct {
+		name         string
+		targetExists bool
+	}{
+		{"existing target", true},
+		{"target not created yet", false},
+	} {
+		t.Run(test.name, func(t *testing.T) {
+			home := t.TempDir()
+			if err := os.Mkdir(filepath.Join(home, "dotfiles"), 0o755); err != nil {
+				t.Fatal(err)
+			}
+			target := filepath.Join(home, "dotfiles", "warprc")
+			want := "new:/new\n"
+			if test.targetExists {
+				if err := os.WriteFile(target, []byte("old:/old\n"), 0o600); err != nil {
+					t.Fatal(err)
+				}
+				want = "old:/old\n" + want
+			}
+			link := filepath.Join(home, ".warprc")
+			if err := os.Symlink(filepath.Join("dotfiles", "warprc"), link); err != nil {
+				t.Skipf("cannot create symlink: %v", err)
+			}
+
+			if err := (Store{path: link}).Put("new", "/new"); err != nil {
+				t.Fatal(err)
+			}
+
+			info, err := os.Lstat(link)
+			if err != nil {
+				t.Fatal(err)
+			}
+			if info.Mode()&os.ModeSymlink == 0 {
+				t.Error("config symlink was replaced by a regular file")
+			}
+			contents, err := os.ReadFile(target)
+			if err != nil {
+				t.Fatal(err)
+			}
+			if got := string(contents); got != want {
+				t.Errorf("symlink target = %q, want %q", got, want)
+			}
+		})
 	}
 }

@@ -48,7 +48,11 @@ var showCmd = &cobra.Command{
 		}
 		var names []string
 		for _, point := range points {
-			if point.Path == currentPath || sameDir(current, point.Path) {
+			dir, err := point.Dir()
+			if err != nil {
+				return err
+			}
+			if dir == currentPath || sameDir(current, dir) {
 				names = append(names, point.Name)
 			}
 		}
