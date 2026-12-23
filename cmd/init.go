@@ -83,6 +83,18 @@ wd() {
         return
     fi
 
+    # A flag after a warp point asks for output such as help, not a warp.
+    local arg
+    for arg in "$@"; do
+        case "$arg" in
+            --) break ;;
+            -?*)
+                command wd "$@"
+                return
+                ;;
+        esac
+    done
+
     case "$1" in
         @PASSTHROUGH@)
             command wd "$@"
@@ -113,6 +125,15 @@ const powershellScript = `function wd {
             wd ($selection -split ':', 2)[0]
         }
         return
+    }
+
+    # A flag after a warp point asks for output such as help, not a warp.
+    foreach ($arg in $args) {
+        if ($arg -eq '--') { break }
+        if ($arg -like '-?*') {
+            & $wdBin @args
+            return
+        }
     }
 
     switch ($args[0]) {

@@ -1,7 +1,6 @@
 package cmd
 
 import (
-	"bufio"
 	"errors"
 	"fmt"
 	"io/fs"
@@ -44,26 +43,22 @@ func newStore() (Store, error) {
 }
 
 func (s Store) Load() ([]WarpPoint, error) {
-	file, err := os.Open(s.path)
+	contents, err := os.ReadFile(s.path)
 	if err != nil {
 		return nil, err
 	}
-	defer file.Close()
 
 	var points []WarpPoint
 	indexes := make(map[string]int)
-	scanner := bufio.NewScanner(file)
-	lineNumber := 0
-	for scanner.Scan() {
-		lineNumber++
-		line := scanner.Text()
+	for lineIndex, line := range strings.Split(string(contents), "\n") {
+		line = strings.TrimRight(line, "\r")
 		if line == "" {
 			continue
 		}
 
 		parts := strings.SplitN(line, ":", 2)
 		if len(parts) != 2 || parts[0] == "" || parts[1] == "" {
-			return nil, fmt.Errorf("invalid warp point at %s:%d", s.path, lineNumber)
+			return nil, fmt.Errorf("invalid warp point at %s:%d", s.path, lineIndex+1)
 		}
 
 		point := WarpPoint{Name: parts[0], Path: parts[1]}
@@ -73,9 +68,6 @@ func (s Store) Load() ([]WarpPoint, error) {
 		}
 		indexes[point.Name] = len(points)
 		points = append(points, point)
-	}
-	if err := scanner.Err(); err != nil {
-		return nil, fmt.Errorf("read %s: %w", s.path, err)
 	}
 	return points, nil
 }
@@ -99,6 +91,10 @@ func (s Store) Put(name, path string) error {
 	}
 	if path == "" {
 		return errors.New("warp point paths must be non-empty")
+	}
+	// The config holds one point per line, so a line break would corrupt it.
+	if strings.ContainsAny(name+path, "\r\n") {
+		return errors.New("warp point names and paths cannot contain line breaks")
 	}
 
 	points, err := s.Load()

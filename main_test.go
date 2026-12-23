@@ -100,6 +100,8 @@ func helperEnv(home string, extra ...string) []string {
 			env = append(env, value)
 		}
 	}
+	// Race-enabled binaries otherwise sleep for a second on every exit.
+	env = append(env, "GORACE=atexit_sleep_ms=0")
 	return append(env, append([]string{"HOME=" + home, "USERPROFILE=" + home, "WD_HELPER_PROCESS=1"}, extra...)...)
 }
 
@@ -404,6 +406,7 @@ type shellAdapter struct {
 	wrapperExt string   // file extension for the generated wrapper script
 	pwdExpr    string   // expression that prints the current directory
 	exitExpr   string   // expression that prints the last command's exit code as "EXIT:<code>"
+	strictMode string   // statement that makes the shell treat errors and unset variables as fatal
 	command    func(binary, wrapperPath, script string) *exec.Cmd
 }
 
@@ -414,6 +417,7 @@ var bashAdapter = shellAdapter{
 	wrapperExt: ".sh",
 	pwdExpr:    "pwd",
 	exitExpr:   `echo "EXIT:$?"`,
+	strictMode: "set -eu",
 	command: func(binary, wrapperPath, script string) *exec.Cmd {
 		return exec.Command(binary, "-c", fmt.Sprintf(". %q; %s", wrapperPath, script))
 	},
@@ -426,6 +430,7 @@ var zshAdapter = shellAdapter{
 	wrapperExt: ".sh",
 	pwdExpr:    "pwd",
 	exitExpr:   `echo "EXIT:$?"`,
+	strictMode: "set -eu",
 	command: func(binary, wrapperPath, script string) *exec.Cmd {
 		return exec.Command(binary, "-c", fmt.Sprintf(". %q; %s", wrapperPath, script))
 	},
@@ -438,6 +443,7 @@ var powershellAdapter = shellAdapter{
 	wrapperExt: ".ps1",
 	pwdExpr:    "Write-Output (Get-Location).Path",
 	exitExpr:   `Write-Output "EXIT:$LASTEXITCODE"`,
+	strictMode: "Set-StrictMode -Version Latest; $ErrorActionPreference = 'Stop'",
 	command: func(binary, wrapperPath, script string) *exec.Cmd {
 		return exec.Command(binary, "-NoProfile", "-NonInteractive", "-Command", fmt.Sprintf(". '%s'; %s", wrapperPath, script))
 	},
@@ -617,6 +623,72 @@ func runShellWrapperSuite(t *testing.T, adapter shellAdapter) {
 		output := run(t, start, "wd spacey; "+adapter.pwdExpr)
 		if got, want := lastLine(output), target; got != want {
 			t.Errorf("cwd after warp to spaced point = %q, want %q", got, want)
+		}
+	})
+
+	t.Run("WarpsToPointWithSpecialCharacters", func(t *testing.T) {
+		// Every character here is also valid in a Windows directory name.
+		target := filepath.Join(tempDir(t), "it's $HOME & [x]; %PATH% `echo` $(echo)")
+		if err := os.MkdirAll(target, 0o755); err != nil {
+			t.Fatal(err)
+		}
+		start := tempDir(t)
+		writeWarpConfig(t, home, "special:"+target+"\n")
+
+		output := run(t, start, "wd special; "+adapter.pwdExpr)
+		if got, want := lastLine(output), target; got != want {
+			t.Errorf("cwd after warp to special point = %q, want %q", got, want)
+		}
+	})
+
+	t.Run("FlagAfterPointDoesNotWarp", func(t *testing.T) {
+		start := tempDir(t)
+		writeWarpConfig(t, home, "alpha:"+tempDir(t)+"\n")
+
+		for _, test := range []struct{ flag, output, exit string }{
+			{"--help", "Usage:", "EXIT:0"},
+			{"-h", "Usage:", "EXIT:0"},
+			{"--version", "wd version", "EXIT:0"},
+			{"-v", "wd version", "EXIT:0"},
+			{"--unknown", "unknown flag", "EXIT:1"},
+		} {
+			output := run(t, start, "wd alpha "+test.flag+"; "+adapter.exitExpr+"; "+adapter.pwdExpr)
+			if !strings.Contains(output, test.output) || !strings.Contains(output, test.exit) {
+				t.Errorf("wd alpha %s output = %q, want %q and %s", test.flag, output, test.output, test.exit)
+			}
+			if got, want := lastLine(output), start; got != want {
+				t.Errorf("cwd after wd alpha %s = %q, want unchanged %q", test.flag, got, want)
+			}
+		}
+	})
+
+	t.Run("WarpsInStrictMode", func(t *testing.T) {
+		target := tempDir(t)
+		start := tempDir(t)
+		writeWarpConfig(t, home, "alpha:"+target+"\n")
+
+		output := run(t, start, adapter.strictMode+"; wd list; wd alpha; "+adapter.pwdExpr)
+		if got, want := lastLine(output), target; got != want {
+			t.Errorf("cwd after strict mode warp = %q, want %q", got, want)
+		}
+
+		output = run(t, start, adapter.strictMode+"; wd; "+adapter.pwdExpr, fzfPath, "WD_FZF_PICK=alpha")
+		if got, want := lastLine(output), target; got != want {
+			t.Errorf("cwd after strict mode fzf pick = %q, want %q", got, want)
+		}
+	})
+
+	t.Run("DeletedTargetDoesNotWarp", func(t *testing.T) {
+		start := tempDir(t)
+		writeWarpConfig(t, home, "gone:"+filepath.Join(tempDir(t), "gone")+"\n")
+
+		output := run(t, start, "wd gone; "+adapter.exitExpr+"; "+adapter.pwdExpr)
+		// Set-Location reports an error without changing $LASTEXITCODE.
+		if adapter.name != "powershell" && !strings.Contains(output, "EXIT:1") {
+			t.Errorf("output = %q, want it to contain EXIT:1", output)
+		}
+		if got, want := lastLine(output), start; got != want {
+			t.Errorf("cwd after warp to deleted target = %q, want unchanged %q", got, want)
 		}
 	})
 }
