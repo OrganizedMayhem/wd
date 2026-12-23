@@ -42,9 +42,607 @@
         "confidence_score": 0.85,
         "source_file": "README.md"
       }
-    ]
+    ],
+    "schema_version": 1,
+    "graphify_version": "0.9.125"
   },
   "nodes": [
+    {
+      "id": "wd_invocation",
+      "label": "invocation",
+      "_callable": true,
+      "_callable_class": true,
+      "_go_package_path": "github.com/OrganizedMayhem/wd",
+      "_origin": "ast",
+      "community": 0,
+      "community_name": "CLI Integration Tests",
+      "file_type": "code",
+      "norm_label": "invocation",
+      "source_file": "main_test.go",
+      "source_location": "L39"
+    },
+    {
+      "id": "wd_shelladapter",
+      "label": "shellAdapter",
+      "_callable": true,
+      "_callable_class": true,
+      "_go_package_path": "github.com/OrganizedMayhem/wd",
+      "_origin": "ast",
+      "community": 0,
+      "community_name": "CLI Integration Tests",
+      "file_type": "code",
+      "norm_label": "shelladapter",
+      "source_file": "main_test.go",
+      "source_location": "L402"
+    },
+    {
+      "id": "cmd_store",
+      "label": "Store",
+      "_callable": true,
+      "_callable_class": true,
+      "_go_package_path": "github.com/OrganizedMayhem/wd/cmd",
+      "_origin": "ast",
+      "community": 1,
+      "community_name": "Warp Point Store & Fuzz Tests",
+      "file_type": "code",
+      "norm_label": "store",
+      "source_file": "cmd/store.go",
+      "source_location": "L33"
+    },
+    {
+      "id": "cmd_warppoint",
+      "label": "WarpPoint",
+      "_callable": true,
+      "_callable_class": true,
+      "_go_package_path": "github.com/OrganizedMayhem/wd/cmd",
+      "_origin": "ast",
+      "community": 1,
+      "community_name": "Warp Point Store & Fuzz Tests",
+      "file_type": "code",
+      "norm_label": "warppoint",
+      "source_file": "cmd/store.go",
+      "source_location": "L14"
+    },
+    {
+      "id": "main_test_completions",
+      "label": "completions()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 0,
+      "community_name": "CLI Integration Tests",
+      "file_type": "code",
+      "norm_label": "completions()",
+      "source_file": "main_test.go",
+      "source_location": "L318"
+    },
+    {
+      "id": "main_test_helperenv",
+      "label": "helperEnv()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 0,
+      "community_name": "CLI Integration Tests",
+      "file_type": "code",
+      "norm_label": "helperenv()",
+      "source_file": "main_test.go",
+      "source_location": "L89"
+    },
+    {
+      "id": "main_test_lastline",
+      "label": "lastLine()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 0,
+      "community_name": "CLI Integration Tests",
+      "file_type": "code",
+      "norm_label": "lastline()",
+      "source_file": "main_test.go",
+      "source_location": "L454"
+    },
+    {
+      "id": "main_test_runshellwrappersuite",
+      "label": "runShellWrapperSuite()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 0,
+      "community_name": "CLI Integration Tests",
+      "file_type": "code",
+      "norm_label": "runshellwrappersuite()",
+      "source_file": "main_test.go",
+      "source_location": "L462"
+    },
+    {
+      "id": "main_test_runwd",
+      "label": "runWD()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 0,
+      "community_name": "CLI Integration Tests",
+      "file_type": "code",
+      "norm_label": "runwd()",
+      "source_file": "main_test.go",
+      "source_location": "L45"
+    },
+    {
+      "id": "main_test_runwdfailure",
+      "label": "runWDFailure()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 0,
+      "community_name": "CLI Integration Tests",
+      "file_type": "code",
+      "norm_label": "runwdfailure()",
+      "source_file": "main_test.go",
+      "source_location": "L60"
+    },
+    {
+      "id": "main_test_tempdir",
+      "label": "tempDir()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 0,
+      "community_name": "CLI Integration Tests",
+      "file_type": "code",
+      "norm_label": "tempdir()",
+      "source_file": "main_test.go",
+      "source_location": "L78"
+    },
+    {
+      "id": "main_test_testaddcdstoresabsolutepath",
+      "label": "TestAddcdStoresAbsolutePath()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 0,
+      "community_name": "CLI Integration Tests",
+      "file_type": "code",
+      "norm_label": "testaddcdstoresabsolutepath()",
+      "source_file": "main_test.go",
+      "source_location": "L158"
+    },
+    {
+      "id": "main_test_testbashwrappersuite",
+      "label": "TestBashWrapperSuite()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 0,
+      "community_name": "CLI Integration Tests",
+      "file_type": "code",
+      "norm_label": "testbashwrappersuite()",
+      "source_file": "main_test.go",
+      "source_location": "L696"
+    },
+    {
+      "id": "main_test_testcleanverbremovesmissingwarppoints",
+      "label": "TestCleanVerbRemovesMissingWarpPoints()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 0,
+      "community_name": "CLI Integration Tests",
+      "file_type": "code",
+      "norm_label": "testcleanverbremovesmissingwarppoints()",
+      "source_file": "main_test.go",
+      "source_location": "L186"
+    },
+    {
+      "id": "main_test_testcommanderrors",
+      "label": "TestCommandErrors()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 0,
+      "community_name": "CLI Integration Tests",
+      "file_type": "code",
+      "norm_label": "testcommanderrors()",
+      "source_file": "main_test.go",
+      "source_location": "L287"
+    },
+    {
+      "id": "main_test_testhomerelativewarppoints",
+      "label": "TestHomeRelativeWarpPoints()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 0,
+      "community_name": "CLI Integration Tests",
+      "file_type": "code",
+      "norm_label": "testhomerelativewarppoints()",
+      "source_file": "main_test.go",
+      "source_location": "L214"
+    },
+    {
+      "id": "main_test_testinformationalverbs",
+      "label": "TestInformationalVerbs()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 0,
+      "community_name": "CLI Integration Tests",
+      "file_type": "code",
+      "norm_label": "testinformationalverbs()",
+      "source_file": "main_test.go",
+      "source_location": "L700"
+    },
+    {
+      "id": "main_test_testlsverblistswarppointcontents",
+      "label": "TestLSVerbListsWarpPointContents()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 0,
+      "community_name": "CLI Integration Tests",
+      "file_type": "code",
+      "norm_label": "testlsverblistswarppointcontents()",
+      "source_file": "main_test.go",
+      "source_location": "L245"
+    },
+    {
+      "id": "main_test_testopenverbusesplatformopener",
+      "label": "TestOpenVerbUsesPlatformOpener()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 0,
+      "community_name": "CLI Integration Tests",
+      "file_type": "code",
+      "norm_label": "testopenverbusesplatformopener()",
+      "source_file": "main_test.go",
+      "source_location": "L258"
+    },
+    {
+      "id": "main_test_testpowershellwrappersuite",
+      "label": "TestPowerShellWrapperSuite()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 0,
+      "community_name": "CLI Integration Tests",
+      "file_type": "code",
+      "norm_label": "testpowershellwrappersuite()",
+      "source_file": "main_test.go",
+      "source_location": "L698"
+    },
+    {
+      "id": "main_test_testshowmatchessymlinkeddirectory",
+      "label": "TestShowMatchesSymlinkedDirectory()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 0,
+      "community_name": "CLI Integration Tests",
+      "file_type": "code",
+      "norm_label": "testshowmatchessymlinkeddirectory()",
+      "source_file": "main_test.go",
+      "source_location": "L172"
+    },
+    {
+      "id": "main_test_testwarppointcompletion",
+      "label": "TestWarpPointCompletion()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 0,
+      "community_name": "CLI Integration Tests",
+      "file_type": "code",
+      "norm_label": "testwarppointcompletion()",
+      "source_file": "main_test.go",
+      "source_location": "L330"
+    },
+    {
+      "id": "main_test_testwarppointverbs",
+      "label": "TestWarpPointVerbs()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 0,
+      "community_name": "CLI Integration Tests",
+      "file_type": "code",
+      "norm_label": "testwarppointverbs()",
+      "source_file": "main_test.go",
+      "source_location": "L115"
+    },
+    {
+      "id": "main_test_testzshwrappersuite",
+      "label": "TestZshWrapperSuite()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 0,
+      "community_name": "CLI Integration Tests",
+      "file_type": "code",
+      "norm_label": "testzshwrappersuite()",
+      "source_file": "main_test.go",
+      "source_location": "L697"
+    },
+    {
+      "id": "main_test_writefakefzf",
+      "label": "writeFakeFzf()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 0,
+      "community_name": "CLI Integration Tests",
+      "file_type": "code",
+      "norm_label": "writefakefzf()",
+      "source_file": "main_test.go",
+      "source_location": "L372"
+    },
+    {
+      "id": "main_test_writeshim",
+      "label": "writeShim()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 0,
+      "community_name": "CLI Integration Tests",
+      "file_type": "code",
+      "norm_label": "writeshim()",
+      "source_file": "main_test.go",
+      "source_location": "L354"
+    },
+    {
+      "id": "main_test_writewarpconfig",
+      "label": "writeWarpConfig()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 0,
+      "community_name": "CLI Integration Tests",
+      "file_type": "code",
+      "norm_label": "writewarpconfig()",
+      "source_file": "main_test.go",
+      "source_location": "L108"
+    },
+    {
+      "id": "cmd_store_clean",
+      "label": ".Clean()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 1,
+      "community_name": "Warp Point Store & Fuzz Tests",
+      "file_type": "code",
+      "norm_label": ".clean()",
+      "source_file": "cmd/store.go",
+      "source_location": "L138"
+    },
+    {
+      "id": "cmd_store_fuzz_test_fuzzstoreload",
+      "label": "FuzzStoreLoad()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 1,
+      "community_name": "Warp Point Store & Fuzz Tests",
+      "file_type": "code",
+      "norm_label": "fuzzstoreload()",
+      "source_file": "cmd/store_fuzz_test.go",
+      "source_location": "L56"
+    },
+    {
+      "id": "cmd_store_fuzz_test_fuzzstoreputroundtrip",
+      "label": "FuzzStorePutRoundTrip()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 1,
+      "community_name": "Warp Point Store & Fuzz Tests",
+      "file_type": "code",
+      "norm_label": "fuzzstoreputroundtrip()",
+      "source_file": "cmd/store_fuzz_test.go",
+      "source_location": "L13"
+    },
+    {
+      "id": "cmd_store_fuzz_test_teststoreloadslonglines",
+      "label": "TestStoreLoadsLongLines()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 1,
+      "community_name": "Warp Point Store & Fuzz Tests",
+      "file_type": "code",
+      "norm_label": "teststoreloadslonglines()",
+      "source_file": "cmd/store_fuzz_test.go",
+      "source_location": "L105"
+    },
+    {
+      "id": "cmd_store_fuzz_test_teststorerejectslinebreaks",
+      "label": "TestStoreRejectsLineBreaks()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 1,
+      "community_name": "Warp Point Store & Fuzz Tests",
+      "file_type": "code",
+      "norm_label": "teststorerejectslinebreaks()",
+      "source_file": "cmd/store_fuzz_test.go",
+      "source_location": "L88"
+    },
+    {
+      "id": "cmd_store_get",
+      "label": ".Get()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 1,
+      "community_name": "Warp Point Store & Fuzz Tests",
+      "file_type": "code",
+      "norm_label": ".get()",
+      "source_file": "cmd/store.go",
+      "source_location": "L75"
+    },
+    {
+      "id": "cmd_store_load",
+      "label": ".Load()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 1,
+      "community_name": "Warp Point Store & Fuzz Tests",
+      "file_type": "code",
+      "norm_label": ".load()",
+      "source_file": "cmd/store.go",
+      "source_location": "L45"
+    },
+    {
+      "id": "cmd_store_put",
+      "label": ".Put()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 1,
+      "community_name": "Warp Point Store & Fuzz Tests",
+      "file_type": "code",
+      "norm_label": ".put()",
+      "source_file": "cmd/store.go",
+      "source_location": "L88"
+    },
+    {
+      "id": "cmd_store_remove",
+      "label": ".Remove()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 1,
+      "community_name": "Warp Point Store & Fuzz Tests",
+      "file_type": "code",
+      "norm_label": ".remove()",
+      "source_file": "cmd/store.go",
+      "source_location": "L118"
+    },
+    {
+      "id": "cmd_store_resolvepath",
+      "label": ".resolvePath()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 1,
+      "community_name": "Warp Point Store & Fuzz Tests",
+      "file_type": "code",
+      "norm_label": ".resolvepath()",
+      "source_file": "cmd/store.go",
+      "source_location": "L170"
+    },
+    {
+      "id": "cmd_store_save",
+      "label": ".Save()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 1,
+      "community_name": "Warp Point Store & Fuzz Tests",
+      "file_type": "code",
+      "norm_label": ".save()",
+      "source_file": "cmd/store.go",
+      "source_location": "L189"
+    },
+    {
+      "id": "cmd_store_test_teststoreloadrejectsmalformedconfig",
+      "label": "TestStoreLoadRejectsMalformedConfig()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 1,
+      "community_name": "Warp Point Store & Fuzz Tests",
+      "file_type": "code",
+      "norm_label": "teststoreloadrejectsmalformedconfig()",
+      "source_file": "cmd/store_test.go",
+      "source_location": "L54"
+    },
+    {
+      "id": "cmd_store_test_teststoreputreplacesexistingpoint",
+      "label": "TestStorePutReplacesExistingPoint()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 1,
+      "community_name": "Warp Point Store & Fuzz Tests",
+      "file_type": "code",
+      "norm_label": "teststoreputreplacesexistingpoint()",
+      "source_file": "cmd/store_test.go",
+      "source_location": "L11"
+    },
+    {
+      "id": "cmd_store_test_teststoreremoveandcleanwriteconsistentconfig",
+      "label": "TestStoreRemoveAndCleanWriteConsistentConfig()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 1,
+      "community_name": "Warp Point Store & Fuzz Tests",
+      "file_type": "code",
+      "norm_label": "teststoreremoveandcleanwriteconsistentconfig()",
+      "source_file": "cmd/store_test.go",
+      "source_location": "L69"
+    },
+    {
+      "id": "cmd_store_test_teststoresavekeepssymlinkedconfig",
+      "label": "TestStoreSaveKeepsSymlinkedConfig()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 1,
+      "community_name": "Warp Point Store & Fuzz Tests",
+      "file_type": "code",
+      "norm_label": "teststoresavekeepssymlinkedconfig()",
+      "source_file": "cmd/store_test.go",
+      "source_location": "L96"
+    },
+    {
+      "id": "cmd_warppoint_dir",
+      "label": ".Dir()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 1,
+      "community_name": "Warp Point Store & Fuzz Tests",
+      "file_type": "code",
+      "norm_label": ".dir()",
+      "source_file": "cmd/store.go",
+      "source_location": "L21"
+    },
+    {
+      "id": "cmd_clean_init",
+      "label": "init()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 4,
+      "community_name": "Clean, List & Show Commands",
+      "file_type": "code",
+      "norm_label": "init()",
+      "source_file": "cmd/clean.go",
+      "source_location": "L43"
+    },
+    {
+      "id": "cmd_show_init",
+      "label": "init()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 4,
+      "community_name": "Clean, List & Show Commands",
+      "file_type": "code",
+      "norm_label": "init()",
+      "source_file": "cmd/show.go",
+      "source_location": "L68"
+    },
+    {
+      "id": "cmd_show_samedir",
+      "label": "sameDir()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 4,
+      "community_name": "Clean, List & Show Commands",
+      "file_type": "code",
+      "norm_label": "samedir()",
+      "source_file": "cmd/show.go",
+      "source_location": "L75"
+    },
+    {
+      "id": "cmd_store_newstore",
+      "label": "newStore()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 4,
+      "community_name": "Clean, List & Show Commands",
+      "file_type": "code",
+      "norm_label": "newstore()",
+      "source_file": "cmd/store.go",
+      "source_location": "L37"
+    },
+    {
+      "id": "cmd_init_init",
+      "label": "init()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 6,
+      "community_name": "Root Command & Shell Init",
+      "file_type": "code",
+      "norm_label": "init()",
+      "source_file": "cmd/init.go",
+      "source_location": "L159"
+    },
+    {
+      "id": "main_test_testwdhelperprocess",
+      "label": "TestWDHelperProcess()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 9,
+      "community_name": "Program Entry",
+      "file_type": "code",
+      "norm_label": "testwdhelperprocess()",
+      "source_file": "main_test.go",
+      "source_location": "L18"
+    },
     {
       "id": "go_type_os_exec_cmd",
       "label": "os/exec.Cmd",
@@ -79,483 +677,43 @@
       "source_location": "L1"
     },
     {
-      "id": "main_test_completions",
-      "label": "completions()",
-      "_origin": "ast",
-      "community": 0,
-      "community_name": "CLI Integration Tests",
-      "file_type": "code",
-      "norm_label": "completions()",
-      "source_file": "main_test.go",
-      "source_location": "L276"
-    },
-    {
-      "id": "main_test_helperenv",
-      "label": "helperEnv()",
-      "_origin": "ast",
-      "community": 0,
-      "community_name": "CLI Integration Tests",
-      "file_type": "code",
-      "norm_label": "helperenv()",
-      "source_file": "main_test.go",
-      "source_location": "L89"
-    },
-    {
-      "id": "main_test_lastline",
-      "label": "lastLine()",
-      "_origin": "ast",
-      "community": 0,
-      "community_name": "CLI Integration Tests",
-      "file_type": "code",
-      "norm_label": "lastline()",
-      "source_file": "main_test.go",
-      "source_location": "L408"
-    },
-    {
-      "id": "main_test_runshellwrappersuite",
-      "label": "runShellWrapperSuite()",
-      "_origin": "ast",
-      "community": 0,
-      "community_name": "CLI Integration Tests",
-      "file_type": "code",
-      "norm_label": "runshellwrappersuite()",
-      "source_file": "main_test.go",
-      "source_location": "L416"
-    },
-    {
-      "id": "main_test_runwd",
-      "label": "runWD()",
-      "_origin": "ast",
-      "community": 0,
-      "community_name": "CLI Integration Tests",
-      "file_type": "code",
-      "norm_label": "runwd()",
-      "source_file": "main_test.go",
-      "source_location": "L45"
-    },
-    {
-      "id": "main_test_runwdfailure",
-      "label": "runWDFailure()",
-      "_origin": "ast",
-      "community": 0,
-      "community_name": "CLI Integration Tests",
-      "file_type": "code",
-      "norm_label": "runwdfailure()",
-      "source_file": "main_test.go",
-      "source_location": "L60"
-    },
-    {
-      "id": "main_test_tempdir",
-      "label": "tempDir()",
-      "_origin": "ast",
-      "community": 0,
-      "community_name": "CLI Integration Tests",
-      "file_type": "code",
-      "norm_label": "tempdir()",
-      "source_file": "main_test.go",
-      "source_location": "L78"
-    },
-    {
-      "id": "main_test_testaddcdstoresabsolutepath",
-      "label": "TestAddcdStoresAbsolutePath()",
-      "_origin": "ast",
-      "community": 0,
-      "community_name": "CLI Integration Tests",
-      "file_type": "code",
-      "norm_label": "testaddcdstoresabsolutepath()",
-      "source_file": "main_test.go",
-      "source_location": "L156"
-    },
-    {
-      "id": "main_test_testbashwrappersuite",
-      "label": "TestBashWrapperSuite()",
-      "_origin": "ast",
-      "community": 0,
-      "community_name": "CLI Integration Tests",
-      "file_type": "code",
-      "norm_label": "testbashwrappersuite()",
-      "source_file": "main_test.go",
-      "source_location": "L584"
-    },
-    {
-      "id": "main_test_testcleanverbremovesmissingwarppoints",
-      "label": "TestCleanVerbRemovesMissingWarpPoints()",
-      "_origin": "ast",
-      "community": 0,
-      "community_name": "CLI Integration Tests",
-      "file_type": "code",
-      "norm_label": "testcleanverbremovesmissingwarppoints()",
-      "source_file": "main_test.go",
-      "source_location": "L184"
-    },
-    {
-      "id": "main_test_testcommanderrors",
-      "label": "TestCommandErrors()",
-      "_origin": "ast",
-      "community": 0,
-      "community_name": "CLI Integration Tests",
-      "file_type": "code",
-      "norm_label": "testcommanderrors()",
-      "source_file": "main_test.go",
-      "source_location": "L245"
-    },
-    {
-      "id": "main_test_testinformationalverbs",
-      "label": "TestInformationalVerbs()",
-      "_origin": "ast",
-      "community": 0,
-      "community_name": "CLI Integration Tests",
-      "file_type": "code",
-      "norm_label": "testinformationalverbs()",
-      "source_file": "main_test.go",
-      "source_location": "L588"
-    },
-    {
-      "id": "main_test_testlsverblistswarppointcontents",
-      "label": "TestLSVerbListsWarpPointContents()",
-      "_origin": "ast",
-      "community": 0,
-      "community_name": "CLI Integration Tests",
-      "file_type": "code",
-      "norm_label": "testlsverblistswarppointcontents()",
-      "source_file": "main_test.go",
-      "source_location": "L203"
-    },
-    {
-      "id": "main_test_testopenverbusesplatformopener",
-      "label": "TestOpenVerbUsesPlatformOpener()",
-      "_origin": "ast",
-      "community": 0,
-      "community_name": "CLI Integration Tests",
-      "file_type": "code",
-      "norm_label": "testopenverbusesplatformopener()",
-      "source_file": "main_test.go",
-      "source_location": "L216"
-    },
-    {
-      "id": "main_test_testpowershellwrappersuite",
-      "label": "TestPowerShellWrapperSuite()",
-      "_origin": "ast",
-      "community": 0,
-      "community_name": "CLI Integration Tests",
-      "file_type": "code",
-      "norm_label": "testpowershellwrappersuite()",
-      "source_file": "main_test.go",
-      "source_location": "L586"
-    },
-    {
-      "id": "main_test_testshowmatchessymlinkeddirectory",
-      "label": "TestShowMatchesSymlinkedDirectory()",
-      "_origin": "ast",
-      "community": 0,
-      "community_name": "CLI Integration Tests",
-      "file_type": "code",
-      "norm_label": "testshowmatchessymlinkeddirectory()",
-      "source_file": "main_test.go",
-      "source_location": "L170"
-    },
-    {
-      "id": "main_test_testwarppointcompletion",
-      "label": "TestWarpPointCompletion()",
-      "_origin": "ast",
-      "community": 0,
-      "community_name": "CLI Integration Tests",
-      "file_type": "code",
-      "norm_label": "testwarppointcompletion()",
-      "source_file": "main_test.go",
-      "source_location": "L288"
-    },
-    {
-      "id": "main_test_testwarppointverbs",
-      "label": "TestWarpPointVerbs()",
-      "_origin": "ast",
-      "community": 0,
-      "community_name": "CLI Integration Tests",
-      "file_type": "code",
-      "norm_label": "testwarppointverbs()",
-      "source_file": "main_test.go",
-      "source_location": "L113"
-    },
-    {
-      "id": "main_test_testzshwrappersuite",
-      "label": "TestZshWrapperSuite()",
-      "_origin": "ast",
-      "community": 0,
-      "community_name": "CLI Integration Tests",
-      "file_type": "code",
-      "norm_label": "testzshwrappersuite()",
-      "source_file": "main_test.go",
-      "source_location": "L585"
-    },
-    {
-      "id": "main_test_writefakefzf",
-      "label": "writeFakeFzf()",
-      "_origin": "ast",
-      "community": 0,
-      "community_name": "CLI Integration Tests",
-      "file_type": "code",
-      "norm_label": "writefakefzf()",
-      "source_file": "main_test.go",
-      "source_location": "L330"
-    },
-    {
-      "id": "main_test_writeshim",
-      "label": "writeShim()",
-      "_origin": "ast",
-      "community": 0,
-      "community_name": "CLI Integration Tests",
-      "file_type": "code",
-      "norm_label": "writeshim()",
-      "source_file": "main_test.go",
-      "source_location": "L312"
-    },
-    {
-      "id": "main_test_writewarpconfig",
-      "label": "writeWarpConfig()",
-      "_origin": "ast",
-      "community": 0,
-      "community_name": "CLI Integration Tests",
-      "file_type": "code",
-      "norm_label": "writewarpconfig()",
-      "source_file": "main_test.go",
-      "source_location": "L106"
-    },
-    {
-      "id": "wd_invocation",
-      "label": "invocation",
-      "_origin": "ast",
-      "community": 0,
-      "community_name": "CLI Integration Tests",
-      "file_type": "code",
-      "norm_label": "invocation",
-      "source_file": "main_test.go",
-      "source_location": "L39"
-    },
-    {
-      "id": "wd_shelladapter",
-      "label": "shellAdapter",
-      "_origin": "ast",
-      "community": 0,
-      "community_name": "CLI Integration Tests",
-      "file_type": "code",
-      "norm_label": "shelladapter",
-      "source_file": "main_test.go",
-      "source_location": "L360"
-    },
-    {
-      "id": "cmd_root",
-      "label": "root.go",
+      "id": "cmd_store_fuzz_test",
+      "label": "store_fuzz_test.go",
       "_origin": "ast",
       "community": 1,
-      "community_name": "Root Command & Entry",
+      "community_name": "Warp Point Store & Fuzz Tests",
       "file_type": "code",
-      "norm_label": "root.go",
-      "source_file": "cmd/root.go",
+      "norm_label": "store_fuzz_test.go",
+      "source_file": "cmd/store_fuzz_test.go",
       "source_location": "L1"
-    },
-    {
-      "id": "cmd_root_addpoint",
-      "label": "addPoint()",
-      "_origin": "ast",
-      "community": 1,
-      "community_name": "Root Command & Entry",
-      "file_type": "code",
-      "norm_label": "addpoint()",
-      "source_file": "cmd/root.go",
-      "source_location": "L70"
-    },
-    {
-      "id": "cmd_root_execute",
-      "label": "Execute()",
-      "_origin": "ast",
-      "community": 1,
-      "community_name": "Root Command & Entry",
-      "file_type": "code",
-      "norm_label": "execute()",
-      "source_file": "cmd/root.go",
-      "source_location": "L90"
-    },
-    {
-      "id": "cmd_root_getwarppoint",
-      "label": "getWarpPoint()",
-      "_origin": "ast",
-      "community": 1,
-      "community_name": "Root Command & Entry",
-      "file_type": "code",
-      "norm_label": "getwarppoint()",
-      "source_file": "cmd/root.go",
-      "source_location": "L42"
-    },
-    {
-      "id": "cmd_root_init",
-      "label": "init()",
-      "_origin": "ast",
-      "community": 1,
-      "community_name": "Root Command & Entry",
-      "file_type": "code",
-      "norm_label": "init()",
-      "source_file": "cmd/root.go",
-      "source_location": "L97"
-    },
-    {
-      "id": "cmd_root_passthroughargs",
-      "label": "passthroughArgs()",
-      "_origin": "ast",
-      "community": 1,
-      "community_name": "Root Command & Entry",
-      "file_type": "code",
-      "norm_label": "passthroughargs()",
-      "source_file": "cmd/root.go",
-      "source_location": "L59"
-    },
-    {
-      "id": "cmd_store_newstore",
-      "label": "newStore()",
-      "_origin": "ast",
-      "community": 1,
-      "community_name": "Root Command & Entry",
-      "file_type": "code",
-      "norm_label": "newstore()",
-      "source_file": "cmd/store.go",
-      "source_location": "L24"
-    },
-    {
-      "id": "main_main",
-      "label": "main()",
-      "_origin": "ast",
-      "community": 1,
-      "community_name": "Root Command & Entry",
-      "file_type": "code",
-      "norm_label": "main()",
-      "source_file": "main.go",
-      "source_location": "L5"
-    },
-    {
-      "id": "main_test_testwdhelperprocess",
-      "label": "TestWDHelperProcess()",
-      "_origin": "ast",
-      "community": 1,
-      "community_name": "Root Command & Entry",
-      "file_type": "code",
-      "norm_label": "testwdhelperprocess()",
-      "source_file": "main_test.go",
-      "source_location": "L18"
-    },
-    {
-      "id": "cmd_add",
-      "label": "add.go",
-      "_origin": "ast",
-      "community": 10,
-      "community_name": "Add Commands & Store Tests",
-      "file_type": "code",
-      "norm_label": "add.go",
-      "source_file": "cmd/add.go",
-      "source_location": "L1"
-    },
-    {
-      "id": "cmd_add_init",
-      "label": "init()",
-      "_origin": "ast",
-      "community": 10,
-      "community_name": "Add Commands & Store Tests",
-      "file_type": "code",
-      "norm_label": "init()",
-      "source_file": "cmd/add.go",
-      "source_location": "L32"
-    },
-    {
-      "id": "cmd_addcd",
-      "label": "addcd.go",
-      "_origin": "ast",
-      "community": 10,
-      "community_name": "Add Commands & Store Tests",
-      "file_type": "code",
-      "norm_label": "addcd.go",
-      "source_file": "cmd/addcd.go",
-      "source_location": "L1"
-    },
-    {
-      "id": "cmd_addcd_init",
-      "label": "init()",
-      "_origin": "ast",
-      "community": 10,
-      "community_name": "Add Commands & Store Tests",
-      "file_type": "code",
-      "norm_label": "init()",
-      "source_file": "cmd/addcd.go",
-      "source_location": "L28"
     },
     {
       "id": "cmd_store_test",
       "label": "store_test.go",
       "_origin": "ast",
-      "community": 10,
-      "community_name": "Add Commands & Store Tests",
+      "community": 1,
+      "community_name": "Warp Point Store & Fuzz Tests",
       "file_type": "code",
       "norm_label": "store_test.go",
       "source_file": "cmd/store_test.go",
       "source_location": "L1"
     },
     {
-      "id": "cmd_store_test_teststoreloadrejectsmalformedconfig",
-      "label": "TestStoreLoadRejectsMalformedConfig()",
+      "id": "go_type_testing_f",
+      "label": "testing.F",
       "_origin": "ast",
-      "community": 10,
-      "community_name": "Add Commands & Store Tests",
+      "community": 1,
+      "community_name": "Warp Point Store & Fuzz Tests",
       "file_type": "code",
-      "norm_label": "teststoreloadrejectsmalformedconfig()",
-      "source_file": "cmd/store_test.go",
-      "source_location": "L54"
-    },
-    {
-      "id": "cmd_store_test_teststoreputreplacesexistingpoint",
-      "label": "TestStorePutReplacesExistingPoint()",
-      "_origin": "ast",
-      "community": 10,
-      "community_name": "Add Commands & Store Tests",
-      "file_type": "code",
-      "norm_label": "teststoreputreplacesexistingpoint()",
-      "source_file": "cmd/store_test.go",
-      "source_location": "L11"
-    },
-    {
-      "id": "cmd_store_test_teststoreremoveandcleanwriteconsistentconfig",
-      "label": "TestStoreRemoveAndCleanWriteConsistentConfig()",
-      "_origin": "ast",
-      "community": 10,
-      "community_name": "Add Commands & Store Tests",
-      "file_type": "code",
-      "norm_label": "teststoreremoveandcleanwriteconsistentconfig()",
-      "source_file": "cmd/store_test.go",
-      "source_location": "L69"
-    },
-    {
-      "id": "cmd_open",
-      "label": "open.go",
-      "_origin": "ast",
-      "community": 12,
-      "community_name": "Open Command",
-      "file_type": "code",
-      "norm_label": "open.go",
-      "source_file": "cmd/open.go",
-      "source_location": "L1"
-    },
-    {
-      "id": "cmd_open_init",
-      "label": "init()",
-      "_origin": "ast",
-      "community": 12,
-      "community_name": "Open Command",
-      "file_type": "code",
-      "norm_label": "init()",
-      "source_file": "cmd/open.go",
-      "source_location": "L36"
+      "norm_label": "testing.f",
+      "source_file": "",
+      "source_location": ""
     },
     {
       "id": "pkg_github_com_organizedmayhem_wd",
       "label": "github.com/OrganizedMayhem/wd",
       "_origin": "ast",
-      "community": 13,
+      "community": 10,
       "community_name": "Go Module",
       "ecosystem": "go",
       "file_type": "code",
@@ -565,33 +723,88 @@
       "type": "package"
     },
     {
-      "id": "cmd_init",
-      "label": "init.go",
+      "id": "cmd_add",
+      "label": "add.go",
       "_origin": "ast",
-      "community": 14,
-      "community_name": "Init & Path Commands",
+      "community": 3,
+      "community_name": "Add, Ls, Path, Rm & Version Commands",
       "file_type": "code",
-      "norm_label": "init.go",
-      "source_file": "cmd/init.go",
+      "norm_label": "add.go",
+      "source_file": "cmd/add.go",
       "source_location": "L1"
     },
     {
-      "id": "cmd_init_init",
+      "id": "cmd_add_init",
       "label": "init()",
       "_origin": "ast",
-      "community": 14,
-      "community_name": "Init & Path Commands",
+      "community": 3,
+      "community_name": "Add, Ls, Path, Rm & Version Commands",
       "file_type": "code",
       "norm_label": "init()",
-      "source_file": "cmd/init.go",
-      "source_location": "L138"
+      "source_file": "cmd/add.go",
+      "source_location": "L32"
+    },
+    {
+      "id": "cmd_addcd",
+      "label": "addcd.go",
+      "_origin": "ast",
+      "community": 3,
+      "community_name": "Add, Ls, Path, Rm & Version Commands",
+      "file_type": "code",
+      "norm_label": "addcd.go",
+      "source_file": "cmd/addcd.go",
+      "source_location": "L1"
+    },
+    {
+      "id": "cmd_addcd_init",
+      "label": "init()",
+      "_origin": "ast",
+      "community": 3,
+      "community_name": "Add, Ls, Path, Rm & Version Commands",
+      "file_type": "code",
+      "norm_label": "init()",
+      "source_file": "cmd/addcd.go",
+      "source_location": "L28"
+    },
+    {
+      "id": "cmd_ls",
+      "label": "ls.go",
+      "_origin": "ast",
+      "community": 3,
+      "community_name": "Add, Ls, Path, Rm & Version Commands",
+      "file_type": "code",
+      "norm_label": "ls.go",
+      "source_file": "cmd/ls.go",
+      "source_location": "L1"
+    },
+    {
+      "id": "cmd_ls_init",
+      "label": "init()",
+      "_origin": "ast",
+      "community": 3,
+      "community_name": "Add, Ls, Path, Rm & Version Commands",
+      "file_type": "code",
+      "norm_label": "init()",
+      "source_file": "cmd/ls.go",
+      "source_location": "L31"
+    },
+    {
+      "id": "cmd_open_linux",
+      "label": "open_linux.go",
+      "_origin": "ast",
+      "community": 3,
+      "community_name": "Add, Ls, Path, Rm & Version Commands",
+      "file_type": "code",
+      "norm_label": "open_linux.go",
+      "source_file": "cmd/open_linux.go",
+      "source_location": "L1"
     },
     {
       "id": "cmd_path",
       "label": "path.go",
       "_origin": "ast",
-      "community": 14,
-      "community_name": "Init & Path Commands",
+      "community": 3,
+      "community_name": "Add, Ls, Path, Rm & Version Commands",
       "file_type": "code",
       "norm_label": "path.go",
       "source_file": "cmd/path.go",
@@ -601,18 +814,139 @@
       "id": "cmd_path_init",
       "label": "init()",
       "_origin": "ast",
-      "community": 14,
-      "community_name": "Init & Path Commands",
+      "community": 3,
+      "community_name": "Add, Ls, Path, Rm & Version Commands",
       "file_type": "code",
       "norm_label": "init()",
       "source_file": "cmd/path.go",
       "source_location": "L24"
     },
     {
+      "id": "cmd_rm",
+      "label": "rm.go",
+      "_origin": "ast",
+      "community": 3,
+      "community_name": "Add, Ls, Path, Rm & Version Commands",
+      "file_type": "code",
+      "norm_label": "rm.go",
+      "source_file": "cmd/rm.go",
+      "source_location": "L1"
+    },
+    {
+      "id": "cmd_rm_init",
+      "label": "init()",
+      "_origin": "ast",
+      "community": 3,
+      "community_name": "Add, Ls, Path, Rm & Version Commands",
+      "file_type": "code",
+      "norm_label": "init()",
+      "source_file": "cmd/rm.go",
+      "source_location": "L27"
+    },
+    {
+      "id": "cmd_version",
+      "label": "version.go",
+      "_origin": "ast",
+      "community": 3,
+      "community_name": "Add, Ls, Path, Rm & Version Commands",
+      "file_type": "code",
+      "norm_label": "version.go",
+      "source_file": "cmd/version.go",
+      "source_location": "L1"
+    },
+    {
+      "id": "cmd_version_init",
+      "label": "init()",
+      "_origin": "ast",
+      "community": 3,
+      "community_name": "Add, Ls, Path, Rm & Version Commands",
+      "file_type": "code",
+      "norm_label": "init()",
+      "source_file": "cmd/version.go",
+      "source_location": "L21"
+    },
+    {
+      "id": "main",
+      "label": "main.go",
+      "_origin": "ast",
+      "community": 3,
+      "community_name": "Add, Ls, Path, Rm & Version Commands",
+      "file_type": "code",
+      "norm_label": "main.go",
+      "source_file": "main.go",
+      "source_location": "L1"
+    },
+    {
+      "id": "cmd_clean",
+      "label": "clean.go",
+      "_origin": "ast",
+      "community": 4,
+      "community_name": "Clean, List & Show Commands",
+      "file_type": "code",
+      "norm_label": "clean.go",
+      "source_file": "cmd/clean.go",
+      "source_location": "L1"
+    },
+    {
+      "id": "cmd_list",
+      "label": "list.go",
+      "_origin": "ast",
+      "community": 4,
+      "community_name": "Clean, List & Show Commands",
+      "file_type": "code",
+      "norm_label": "list.go",
+      "source_file": "cmd/list.go",
+      "source_location": "L1"
+    },
+    {
+      "id": "cmd_list_init",
+      "label": "init()",
+      "_origin": "ast",
+      "community": 4,
+      "community_name": "Clean, List & Show Commands",
+      "file_type": "code",
+      "norm_label": "init()",
+      "source_file": "cmd/list.go",
+      "source_location": "L35"
+    },
+    {
+      "id": "cmd_root_getwarppoint",
+      "label": "getWarpPoint()",
+      "_origin": "ast",
+      "community": 4,
+      "community_name": "Clean, List & Show Commands",
+      "file_type": "code",
+      "norm_label": "getwarppoint()",
+      "source_file": "cmd/root.go",
+      "source_location": "L42"
+    },
+    {
+      "id": "cmd_show",
+      "label": "show.go",
+      "_origin": "ast",
+      "community": 4,
+      "community_name": "Clean, List & Show Commands",
+      "file_type": "code",
+      "norm_label": "show.go",
+      "source_file": "cmd/show.go",
+      "source_location": "L1"
+    },
+    {
+      "id": "go_type_os_fileinfo",
+      "label": "os.FileInfo",
+      "_origin": "ast",
+      "community": 4,
+      "community_name": "Clean, List & Show Commands",
+      "file_type": "code",
+      "norm_label": "os.fileinfo",
+      "source_file": "",
+      "source_location": ""
+    },
+    {
       "id": "cmd_open_darwin",
       "label": "open_darwin.go",
       "_origin": "ast",
-      "community": 3,
+      "community": 5,
       "community_name": "Platform Directory Opener",
       "file_type": "code",
       "norm_label": "open_darwin.go",
@@ -623,7 +957,7 @@
       "id": "cmd_open_darwin_opendir",
       "label": "openDir()",
       "_origin": "ast",
-      "community": 3,
+      "community": 5,
       "community_name": "Platform Directory Opener",
       "file_type": "code",
       "norm_label": "opendir()",
@@ -634,7 +968,7 @@
       "id": "cmd_open_linux_opendir",
       "label": "openDir()",
       "_origin": "ast",
-      "community": 3,
+      "community": 5,
       "community_name": "Platform Directory Opener",
       "file_type": "code",
       "norm_label": "opendir()",
@@ -645,7 +979,7 @@
       "id": "cmd_open_runopener",
       "label": "runOpener()",
       "_origin": "ast",
-      "community": 3,
+      "community": 5,
       "community_name": "Platform Directory Opener",
       "file_type": "code",
       "norm_label": "runopener()",
@@ -656,7 +990,7 @@
       "id": "cmd_open_windows",
       "label": "open_windows.go",
       "_origin": "ast",
-      "community": 3,
+      "community": 5,
       "community_name": "Platform Directory Opener",
       "file_type": "code",
       "norm_label": "open_windows.go",
@@ -667,7 +1001,7 @@
       "id": "cmd_open_windows_opendir",
       "label": "openDir()",
       "_origin": "ast",
-      "community": 3,
+      "community": 5,
       "community_name": "Platform Directory Opener",
       "file_type": "code",
       "norm_label": "opendir()",
@@ -678,7 +1012,7 @@
       "id": "go_type_github_com_spf13_cobra_command",
       "label": "github.com/spf13/cobra.Command",
       "_origin": "ast",
-      "community": 3,
+      "community": 5,
       "community_name": "Platform Directory Opener",
       "file_type": "code",
       "norm_label": "github.com/spf13/cobra.command",
@@ -686,198 +1020,110 @@
       "source_location": ""
     },
     {
-      "id": "cmd_store",
-      "label": "Store",
+      "id": "cmd_complete",
+      "label": "complete.go",
       "_origin": "ast",
-      "community": 4,
-      "community_name": "Warp Point Store",
+      "community": 6,
+      "community_name": "Root Command & Shell Init",
       "file_type": "code",
-      "norm_label": "store",
-      "source_file": "cmd/store.go",
-      "source_location": "L20"
-    },
-    {
-      "id": "cmd_store_clean",
-      "label": ".Clean()",
-      "_origin": "ast",
-      "community": 4,
-      "community_name": "Warp Point Store",
-      "file_type": "code",
-      "norm_label": ".clean()",
-      "source_file": "cmd/store.go",
-      "source_location": "L125"
-    },
-    {
-      "id": "cmd_store_get",
-      "label": ".Get()",
-      "_origin": "ast",
-      "community": 4,
-      "community_name": "Warp Point Store",
-      "file_type": "code",
-      "norm_label": ".get()",
-      "source_file": "cmd/store.go",
-      "source_location": "L69"
-    },
-    {
-      "id": "cmd_store_load",
-      "label": ".Load()",
-      "_origin": "ast",
-      "community": 4,
-      "community_name": "Warp Point Store",
-      "file_type": "code",
-      "norm_label": ".load()",
-      "source_file": "cmd/store.go",
-      "source_location": "L32"
-    },
-    {
-      "id": "cmd_store_put",
-      "label": ".Put()",
-      "_origin": "ast",
-      "community": 4,
-      "community_name": "Warp Point Store",
-      "file_type": "code",
-      "norm_label": ".put()",
-      "source_file": "cmd/store.go",
-      "source_location": "L82"
-    },
-    {
-      "id": "cmd_store_remove",
-      "label": ".Remove()",
-      "_origin": "ast",
-      "community": 4,
-      "community_name": "Warp Point Store",
-      "file_type": "code",
-      "norm_label": ".remove()",
-      "source_file": "cmd/store.go",
-      "source_location": "L107"
-    },
-    {
-      "id": "cmd_store_save",
-      "label": ".Save()",
-      "_origin": "ast",
-      "community": 4,
-      "community_name": "Warp Point Store",
-      "file_type": "code",
-      "norm_label": ".save()",
-      "source_file": "cmd/store.go",
-      "source_location": "L145"
-    },
-    {
-      "id": "cmd_warppoint",
-      "label": "WarpPoint",
-      "_origin": "ast",
-      "community": 4,
-      "community_name": "Warp Point Store",
-      "file_type": "code",
-      "norm_label": "warppoint",
-      "source_file": "cmd/store.go",
-      "source_location": "L14"
-    },
-    {
-      "id": "cmd_ls",
-      "label": "ls.go",
-      "_origin": "ast",
-      "community": 5,
-      "community_name": "Ls & Version Commands",
-      "file_type": "code",
-      "norm_label": "ls.go",
-      "source_file": "cmd/ls.go",
+      "norm_label": "complete.go",
+      "source_file": "cmd/complete.go",
       "source_location": "L1"
     },
     {
-      "id": "cmd_ls_init",
+      "id": "cmd_init",
+      "label": "init.go",
+      "_origin": "ast",
+      "community": 6,
+      "community_name": "Root Command & Shell Init",
+      "file_type": "code",
+      "norm_label": "init.go",
+      "source_file": "cmd/init.go",
+      "source_location": "L1"
+    },
+    {
+      "id": "cmd_root",
+      "label": "root.go",
+      "_origin": "ast",
+      "community": 6,
+      "community_name": "Root Command & Shell Init",
+      "file_type": "code",
+      "norm_label": "root.go",
+      "source_file": "cmd/root.go",
+      "source_location": "L1"
+    },
+    {
+      "id": "cmd_root_addpoint",
+      "label": "addPoint()",
+      "_origin": "ast",
+      "community": 6,
+      "community_name": "Root Command & Shell Init",
+      "file_type": "code",
+      "norm_label": "addpoint()",
+      "source_file": "cmd/root.go",
+      "source_location": "L70"
+    },
+    {
+      "id": "cmd_root_init",
       "label": "init()",
       "_origin": "ast",
-      "community": 5,
-      "community_name": "Ls & Version Commands",
+      "community": 6,
+      "community_name": "Root Command & Shell Init",
       "file_type": "code",
       "norm_label": "init()",
-      "source_file": "cmd/ls.go",
-      "source_location": "L31"
+      "source_file": "cmd/root.go",
+      "source_location": "L97"
     },
     {
-      "id": "cmd_open_linux",
-      "label": "open_linux.go",
+      "id": "cmd_root_passthroughargs",
+      "label": "passthroughArgs()",
       "_origin": "ast",
-      "community": 5,
-      "community_name": "Ls & Version Commands",
+      "community": 6,
+      "community_name": "Root Command & Shell Init",
       "file_type": "code",
-      "norm_label": "open_linux.go",
-      "source_file": "cmd/open_linux.go",
-      "source_location": "L1"
-    },
-    {
-      "id": "cmd_version",
-      "label": "version.go",
-      "_origin": "ast",
-      "community": 5,
-      "community_name": "Ls & Version Commands",
-      "file_type": "code",
-      "norm_label": "version.go",
-      "source_file": "cmd/version.go",
-      "source_location": "L1"
-    },
-    {
-      "id": "cmd_version_init",
-      "label": "init()",
-      "_origin": "ast",
-      "community": 5,
-      "community_name": "Ls & Version Commands",
-      "file_type": "code",
-      "norm_label": "init()",
-      "source_file": "cmd/version.go",
-      "source_location": "L21"
-    },
-    {
-      "id": "main",
-      "label": "main.go",
-      "_origin": "ast",
-      "community": 5,
-      "community_name": "Ls & Version Commands",
-      "file_type": "code",
-      "norm_label": "main.go",
-      "source_file": "main.go",
-      "source_location": "L1"
+      "norm_label": "passthroughargs()",
+      "source_file": "cmd/root.go",
+      "source_location": "L59"
     },
     {
       "id": "cmd_complete_completewarppoint",
       "label": "completeWarpPoint()",
       "_origin": "ast",
-      "community": 6,
-      "community_name": "Warp Point Completion",
+      "community": 7,
+      "community_name": "Completion & Open Command",
       "file_type": "code",
       "norm_label": "completewarppoint()",
       "source_file": "cmd/complete.go",
       "source_location": "L11"
     },
     {
-      "id": "cmd_rm",
-      "label": "rm.go",
+      "id": "cmd_open",
+      "label": "open.go",
       "_origin": "ast",
-      "community": 6,
-      "community_name": "Warp Point Completion",
+      "community": 7,
+      "community_name": "Completion & Open Command",
       "file_type": "code",
-      "norm_label": "rm.go",
-      "source_file": "cmd/rm.go",
+      "norm_label": "open.go",
+      "source_file": "cmd/open.go",
       "source_location": "L1"
     },
     {
-      "id": "cmd_rm_init",
+      "id": "cmd_open_init",
       "label": "init()",
       "_origin": "ast",
-      "community": 6,
-      "community_name": "Warp Point Completion",
+      "community": 7,
+      "community_name": "Completion & Open Command",
       "file_type": "code",
       "norm_label": "init()",
-      "source_file": "cmd/rm.go",
-      "source_location": "L27"
+      "source_file": "cmd/open.go",
+      "source_location": "L36"
     },
     {
       "id": "go_type_github_com_spf13_cobra_completion",
       "label": "github.com/spf13/cobra.Completion",
       "_origin": "ast",
-      "community": 6,
-      "community_name": "Warp Point Completion",
+      "community": 7,
+      "community_name": "Completion & Open Command",
       "file_type": "code",
       "norm_label": "github.com/spf13/cobra.completion",
       "source_file": "",
@@ -887,154 +1133,34 @@
       "id": "go_type_github_com_spf13_cobra_shellcompdirective",
       "label": "github.com/spf13/cobra.ShellCompDirective",
       "_origin": "ast",
-      "community": 6,
-      "community_name": "Warp Point Completion",
+      "community": 7,
+      "community_name": "Completion & Open Command",
       "file_type": "code",
       "norm_label": "github.com/spf13/cobra.shellcompdirective",
       "source_file": "",
       "source_location": ""
     },
     {
-      "id": "cmd_complete",
-      "label": "complete.go",
-      "_origin": "ast",
-      "community": 7,
-      "community_name": "Show Command",
-      "file_type": "code",
-      "norm_label": "complete.go",
-      "source_file": "cmd/complete.go",
-      "source_location": "L1"
-    },
-    {
-      "id": "cmd_show",
-      "label": "show.go",
-      "_origin": "ast",
-      "community": 7,
-      "community_name": "Show Command",
-      "file_type": "code",
-      "norm_label": "show.go",
-      "source_file": "cmd/show.go",
-      "source_location": "L1"
-    },
-    {
-      "id": "cmd_show_init",
-      "label": "init()",
-      "_origin": "ast",
-      "community": 7,
-      "community_name": "Show Command",
-      "file_type": "code",
-      "norm_label": "init()",
-      "source_file": "cmd/show.go",
-      "source_location": "L64"
-    },
-    {
-      "id": "cmd_show_samedir",
-      "label": "sameDir()",
-      "_origin": "ast",
-      "community": 7,
-      "community_name": "Show Command",
-      "file_type": "code",
-      "norm_label": "samedir()",
-      "source_file": "cmd/show.go",
-      "source_location": "L71"
-    },
-    {
-      "id": "go_type_os_fileinfo",
-      "label": "os.FileInfo",
-      "_origin": "ast",
-      "community": 7,
-      "community_name": "Show Command",
-      "file_type": "code",
-      "norm_label": "os.fileinfo",
-      "source_file": "",
-      "source_location": ""
-    },
-    {
-      "id": "cmd_clean",
-      "label": "clean.go",
+      "id": "cmd_root_execute",
+      "label": "Execute()",
       "_origin": "ast",
       "community": 9,
-      "community_name": "Clean & List Commands",
+      "community_name": "Program Entry",
       "file_type": "code",
-      "norm_label": "clean.go",
-      "source_file": "cmd/clean.go",
-      "source_location": "L1"
+      "norm_label": "execute()",
+      "source_file": "cmd/root.go",
+      "source_location": "L90"
     },
     {
-      "id": "cmd_clean_init",
-      "label": "init()",
+      "id": "main_main",
+      "label": "main()",
       "_origin": "ast",
       "community": 9,
-      "community_name": "Clean & List Commands",
+      "community_name": "Program Entry",
       "file_type": "code",
-      "norm_label": "init()",
-      "source_file": "cmd/clean.go",
-      "source_location": "L31"
-    },
-    {
-      "id": "cmd_list",
-      "label": "list.go",
-      "_origin": "ast",
-      "community": 9,
-      "community_name": "Clean & List Commands",
-      "file_type": "code",
-      "norm_label": "list.go",
-      "source_file": "cmd/list.go",
-      "source_location": "L1"
-    },
-    {
-      "id": "cmd_list_init",
-      "label": "init()",
-      "_origin": "ast",
-      "community": 9,
-      "community_name": "Clean & List Commands",
-      "file_type": "code",
-      "norm_label": "init()",
-      "source_file": "cmd/list.go",
-      "source_location": "L35"
-    },
-    {
-      "id": "_github_workflows_pages_deploy",
-      "label": "Pages deploy job (stage graphify-out site)",
-      "author": null,
-      "captured_at": null,
-      "community": 11,
-      "community_name": "Pages Graph Publishing",
-      "contributor": null,
-      "file_type": "code",
-      "norm_label": "pages deploy job (stage graphify-out site)",
-      "source_file": ".github/workflows/pages.yml",
-      "source_location": "L22",
-      "source_url": null
-    },
-    {
-      "id": "_github_workflows_pages_pages",
-      "label": "Pages Workflow",
-      "author": null,
-      "captured_at": null,
-      "community": 11,
-      "community_name": "Pages Graph Publishing",
-      "contributor": null,
-      "file_type": "code",
-      "norm_label": "pages workflow",
-      "rationale": "Graph is built locally; this workflow only deploys whatever is committed in graphify-out/ to GitHub Pages.",
-      "source_file": ".github/workflows/pages.yml",
-      "source_location": "L3",
-      "source_url": null
-    },
-    {
-      "id": "_github_workflows_pages_graphify_out",
-      "label": "graphify-out outputs (graph.html, graph.json, GRAPH_REPORT.md)",
-      "author": null,
-      "captured_at": null,
-      "community": 11,
-      "community_name": "Pages Graph Publishing",
-      "contributor": null,
-      "file_type": "concept",
-      "norm_label": "graphify-out outputs (graph.html, graph.json, graph_report.md)",
-      "source_file": ".github/workflows/pages.yml",
-      "source_location": "L35",
-      "source_url": null
+      "norm_label": "main()",
+      "source_file": "main.go",
+      "source_location": "L5"
     },
     {
       "id": "_github_workflows_ci_build",
@@ -1042,7 +1168,7 @@
       "author": null,
       "captured_at": null,
       "community": 2,
-      "community_name": "CI & Release Pipelines",
+      "community_name": "CI, Release & Product Concepts",
       "contributor": null,
       "file_type": "code",
       "norm_label": "ci build job",
@@ -1057,7 +1183,7 @@
       "author": null,
       "captured_at": null,
       "community": 2,
-      "community_name": "CI & Release Pipelines",
+      "community_name": "CI, Release & Product Concepts",
       "contributor": null,
       "file_type": "code",
       "norm_label": "ci checksums job",
@@ -1071,7 +1197,7 @@
       "author": null,
       "captured_at": null,
       "community": 2,
-      "community_name": "CI & Release Pipelines",
+      "community_name": "CI, Release & Product Concepts",
       "contributor": null,
       "file_type": "code",
       "norm_label": "ci workflow",
@@ -1086,7 +1212,7 @@
       "author": null,
       "captured_at": null,
       "community": 2,
-      "community_name": "CI & Release Pipelines",
+      "community_name": "CI, Release & Product Concepts",
       "contributor": null,
       "file_type": "code",
       "norm_label": "ci security job (trivy scan)",
@@ -1101,7 +1227,7 @@
       "author": null,
       "captured_at": null,
       "community": 2,
-      "community_name": "CI & Release Pipelines",
+      "community_name": "CI, Release & Product Concepts",
       "contributor": null,
       "file_type": "code",
       "norm_label": "ci test job (vet + race tests, os matrix)",
@@ -1116,7 +1242,7 @@
       "author": null,
       "captured_at": null,
       "community": 2,
-      "community_name": "CI & Release Pipelines",
+      "community_name": "CI, Release & Product Concepts",
       "contributor": null,
       "file_type": "code",
       "norm_label": "release build job",
@@ -1130,7 +1256,7 @@
       "author": null,
       "captured_at": null,
       "community": 2,
-      "community_name": "CI & Release Pipelines",
+      "community_name": "CI, Release & Product Concepts",
       "contributor": null,
       "file_type": "code",
       "norm_label": "release workflow",
@@ -1144,7 +1270,7 @@
       "author": null,
       "captured_at": null,
       "community": 2,
-      "community_name": "CI & Release Pipelines",
+      "community_name": "CI, Release & Product Concepts",
       "contributor": null,
       "file_type": "code",
       "norm_label": "release publish job (checksums + github release)",
@@ -1158,7 +1284,7 @@
       "author": null,
       "captured_at": null,
       "community": 2,
-      "community_name": "CI & Release Pipelines",
+      "community_name": "CI, Release & Product Concepts",
       "contributor": null,
       "file_type": "code",
       "norm_label": "release validate-tag job (tag on main)",
@@ -1173,7 +1299,7 @@
       "author": null,
       "captured_at": null,
       "community": 2,
-      "community_name": "CI & Release Pipelines",
+      "community_name": "CI, Release & Product Concepts",
       "contributor": null,
       "file_type": "concept",
       "norm_label": "cross-platform build matrix (linux/darwin/windows x amd64/arm64)",
@@ -1187,7 +1313,7 @@
       "author": null,
       "captured_at": null,
       "community": 2,
-      "community_name": "CI & Release Pipelines",
+      "community_name": "CI, Release & Product Concepts",
       "contributor": null,
       "file_type": "concept",
       "norm_label": "trivy filesystem scan",
@@ -1196,26 +1322,12 @@
       "source_url": null
     },
     {
-      "id": "_github_workflows_ci_version_ldflags",
-      "label": "Version injection via -ldflags cmd.version",
-      "author": null,
-      "captured_at": null,
-      "community": 2,
-      "community_name": "CI & Release Pipelines",
-      "contributor": null,
-      "file_type": "rationale",
-      "norm_label": "version injection via -ldflags cmd.version",
-      "source_file": ".github/workflows/ci.yml",
-      "source_location": "L111",
-      "source_url": null
-    },
-    {
       "id": "readme_commands",
       "label": "wd commands (add, list, rm, show, open, ls, path, clean)",
       "author": null,
       "captured_at": null,
-      "community": 8,
-      "community_name": "Product Concepts (README)",
+      "community": 2,
+      "community_name": "CI, Release & Product Concepts",
       "contributor": null,
       "file_type": "concept",
       "norm_label": "wd commands (add, list, rm, show, open, ls, path, clean)",
@@ -1228,8 +1340,8 @@
       "label": "fzf warp point picker (wd with no args)",
       "author": null,
       "captured_at": null,
-      "community": 8,
-      "community_name": "Product Concepts (README)",
+      "community": 2,
+      "community_name": "CI, Release & Product Concepts",
       "contributor": null,
       "file_type": "concept",
       "norm_label": "fzf warp point picker (wd with no args)",
@@ -1243,8 +1355,8 @@
       "label": "mfaerevaag/wd zsh plugin",
       "author": null,
       "captured_at": null,
-      "community": 8,
-      "community_name": "Product Concepts (README)",
+      "community": 2,
+      "community_name": "CI, Release & Product Concepts",
       "contributor": null,
       "file_type": "concept",
       "norm_label": "mfaerevaag/wd zsh plugin",
@@ -1257,8 +1369,8 @@
       "label": "Tab completion (wd completion)",
       "author": null,
       "captured_at": null,
-      "community": 8,
-      "community_name": "Product Concepts (README)",
+      "community": 2,
+      "community_name": "CI, Release & Product Concepts",
       "contributor": null,
       "file_type": "concept",
       "norm_label": "tab completion (wd completion)",
@@ -1271,8 +1383,8 @@
       "label": "Warp point",
       "author": null,
       "captured_at": null,
-      "community": 8,
-      "community_name": "Product Concepts (README)",
+      "community": 2,
+      "community_name": "CI, Release & Product Concepts",
       "contributor": null,
       "file_type": "concept",
       "norm_label": "warp point",
@@ -1285,8 +1397,8 @@
       "label": "wd (warp directory)",
       "author": null,
       "captured_at": null,
-      "community": 8,
-      "community_name": "Product Concepts (README)",
+      "community": 2,
+      "community_name": "CI, Release & Product Concepts",
       "contributor": null,
       "file_type": "document",
       "norm_label": "wd (warp directory)",
@@ -1296,12 +1408,26 @@
       "source_url": null
     },
     {
+      "id": "_github_workflows_ci_version_ldflags",
+      "label": "Version injection via -ldflags cmd.version",
+      "author": null,
+      "captured_at": null,
+      "community": 2,
+      "community_name": "CI, Release & Product Concepts",
+      "contributor": null,
+      "file_type": "rationale",
+      "norm_label": "version injection via -ldflags cmd.version",
+      "source_file": ".github/workflows/ci.yml",
+      "source_location": "L111",
+      "source_url": null
+    },
+    {
       "id": "readme_shell_wrapper",
       "label": "Shell wrapper (wd init)",
       "author": null,
       "captured_at": null,
-      "community": 8,
-      "community_name": "Product Concepts (README)",
+      "community": 2,
+      "community_name": "CI, Release & Product Concepts",
       "contributor": null,
       "file_type": "rationale",
       "norm_label": "shell wrapper (wd init)",
@@ -1311,10 +1437,64 @@
       "source_url": null
     },
     {
+      "id": "_github_workflows_pages_deploy",
+      "label": "Pages deploy job (stage graphify-out site)",
+      "author": null,
+      "captured_at": null,
+      "community": 8,
+      "community_name": "Pages Graph Publishing",
+      "contributor": null,
+      "file_type": "code",
+      "norm_label": "pages deploy job (stage graphify-out site)",
+      "source_file": ".github/workflows/pages.yml",
+      "source_location": "L22",
+      "source_url": null
+    },
+    {
+      "id": "_github_workflows_pages_pages",
+      "label": "Pages Workflow",
+      "author": null,
+      "captured_at": null,
+      "community": 8,
+      "community_name": "Pages Graph Publishing",
+      "contributor": null,
+      "file_type": "code",
+      "norm_label": "pages workflow",
+      "rationale": "Graph is built locally; this workflow only deploys whatever is committed in graphify-out/ to GitHub Pages.",
+      "source_file": ".github/workflows/pages.yml",
+      "source_location": "L3",
+      "source_url": null
+    },
+    {
+      "id": "_github_workflows_pages_graphify_out",
+      "label": "graphify-out outputs (graph.html, graph.json, GRAPH_REPORT.md)",
+      "author": null,
+      "captured_at": null,
+      "community": 8,
+      "community_name": "Pages Graph Publishing",
+      "contributor": null,
+      "file_type": "concept",
+      "norm_label": "graphify-out outputs (graph.html, graph.json, graph_report.md)",
+      "source_file": ".github/workflows/pages.yml",
+      "source_location": "L35",
+      "source_url": null
+    },
+    {
+      "id": "go_pkg_runtime",
+      "label": "go_pkg_runtime",
+      "community": 1,
+      "community_name": "Warp Point Store & Fuzz Tests",
+      "external": true,
+      "file_type": "concept",
+      "norm_label": "go_pkg_runtime",
+      "source_file": "",
+      "type": "external"
+    },
+    {
       "id": "go_pkg_slices",
       "label": "go_pkg_slices",
       "community": 1,
-      "community_name": "Root Command & Entry",
+      "community_name": "Warp Point Store & Fuzz Tests",
       "external": true,
       "file_type": "concept",
       "norm_label": "go_pkg_slices",
@@ -1322,10 +1502,43 @@
       "type": "external"
     },
     {
+      "id": "go_pkg_testing",
+      "label": "go_pkg_testing",
+      "community": 1,
+      "community_name": "Warp Point Store & Fuzz Tests",
+      "external": true,
+      "file_type": "concept",
+      "norm_label": "go_pkg_testing",
+      "source_file": "",
+      "type": "external"
+    },
+    {
+      "id": "go_pkg_fmt",
+      "label": "go_pkg_fmt",
+      "community": 3,
+      "community_name": "Add, Ls, Path, Rm & Version Commands",
+      "external": true,
+      "file_type": "concept",
+      "norm_label": "go_pkg_fmt",
+      "source_file": "",
+      "type": "external"
+    },
+    {
+      "id": "go_pkg_github_com_spf13_cobra",
+      "label": "go_pkg_github_com_spf13_cobra",
+      "community": 3,
+      "community_name": "Add, Ls, Path, Rm & Version Commands",
+      "external": true,
+      "file_type": "concept",
+      "norm_label": "go_pkg_github_com_spf13_cobra",
+      "source_file": "",
+      "type": "external"
+    },
+    {
       "id": "go_pkg_os",
       "label": "go_pkg_os",
-      "community": 10,
-      "community_name": "Add Commands & Store Tests",
+      "community": 3,
+      "community_name": "Add, Ls, Path, Rm & Version Commands",
       "external": true,
       "file_type": "concept",
       "norm_label": "go_pkg_os",
@@ -1335,8 +1548,8 @@
     {
       "id": "go_pkg_path_filepath",
       "label": "go_pkg_path_filepath",
-      "community": 10,
-      "community_name": "Add Commands & Store Tests",
+      "community": 3,
+      "community_name": "Add, Ls, Path, Rm & Version Commands",
       "external": true,
       "file_type": "concept",
       "norm_label": "go_pkg_path_filepath",
@@ -1344,53 +1557,31 @@
       "type": "external"
     },
     {
-      "id": "go_pkg_runtime",
-      "label": "go_pkg_runtime",
-      "community": 10,
-      "community_name": "Add Commands & Store Tests",
+      "id": "go_pkg_errors",
+      "label": "go_pkg_errors",
+      "community": 4,
+      "community_name": "Clean, List & Show Commands",
       "external": true,
       "file_type": "concept",
-      "norm_label": "go_pkg_runtime",
+      "norm_label": "go_pkg_errors",
       "source_file": "",
       "type": "external"
     },
     {
-      "id": "go_pkg_testing",
-      "label": "go_pkg_testing",
-      "community": 10,
-      "community_name": "Add Commands & Store Tests",
+      "id": "go_pkg_io_fs",
+      "label": "go_pkg_io_fs",
+      "community": 4,
+      "community_name": "Clean, List & Show Commands",
       "external": true,
       "file_type": "concept",
-      "norm_label": "go_pkg_testing",
-      "source_file": "",
-      "type": "external"
-    },
-    {
-      "id": "go_pkg_os_exec",
-      "label": "go_pkg_os_exec",
-      "community": 12,
-      "community_name": "Open Command",
-      "external": true,
-      "file_type": "concept",
-      "norm_label": "go_pkg_os_exec",
-      "source_file": "",
-      "type": "external"
-    },
-    {
-      "id": "go_pkg_fmt",
-      "label": "go_pkg_fmt",
-      "community": 14,
-      "community_name": "Init & Path Commands",
-      "external": true,
-      "file_type": "concept",
-      "norm_label": "go_pkg_fmt",
+      "norm_label": "go_pkg_io_fs",
       "source_file": "",
       "type": "external"
     },
     {
       "id": "go_pkg_syscall",
       "label": "go_pkg_syscall",
-      "community": 3,
+      "community": 5,
       "community_name": "Platform Directory Opener",
       "external": true,
       "file_type": "concept",
@@ -1401,7 +1592,7 @@
     {
       "id": "go_pkg_unsafe",
       "label": "go_pkg_unsafe",
-      "community": 3,
+      "community": 5,
       "community_name": "Platform Directory Opener",
       "external": true,
       "file_type": "concept",
@@ -1410,32 +1601,10 @@
       "type": "external"
     },
     {
-      "id": "go_pkg_bufio",
-      "label": "go_pkg_bufio",
-      "community": 4,
-      "community_name": "Warp Point Store",
-      "external": true,
-      "file_type": "concept",
-      "norm_label": "go_pkg_bufio",
-      "source_file": "",
-      "type": "external"
-    },
-    {
-      "id": "go_pkg_github_com_spf13_cobra",
-      "label": "go_pkg_github_com_spf13_cobra",
-      "community": 5,
-      "community_name": "Ls & Version Commands",
-      "external": true,
-      "file_type": "concept",
-      "norm_label": "go_pkg_github_com_spf13_cobra",
-      "source_file": "",
-      "type": "external"
-    },
-    {
       "id": "go_pkg_strings",
       "label": "go_pkg_strings",
-      "community": 7,
-      "community_name": "Show Command",
+      "community": 6,
+      "community_name": "Root Command & Shell Init",
       "external": true,
       "file_type": "concept",
       "norm_label": "go_pkg_strings",
@@ -1443,24 +1612,13 @@
       "type": "external"
     },
     {
-      "id": "go_pkg_errors",
-      "label": "go_pkg_errors",
-      "community": 9,
-      "community_name": "Clean & List Commands",
+      "id": "go_pkg_os_exec",
+      "label": "go_pkg_os_exec",
+      "community": 7,
+      "community_name": "Completion & Open Command",
       "external": true,
       "file_type": "concept",
-      "norm_label": "go_pkg_errors",
-      "source_file": "",
-      "type": "external"
-    },
-    {
-      "id": "go_pkg_io_fs",
-      "label": "go_pkg_io_fs",
-      "community": 9,
-      "community_name": "Clean & List Commands",
-      "external": true,
-      "file_type": "concept",
-      "norm_label": "go_pkg_io_fs",
+      "norm_label": "go_pkg_os_exec",
       "source_file": "",
       "type": "external"
     }
@@ -1476,90 +1634,6 @@
       "context": "call",
       "source_file": "cmd/root.go",
       "source_location": "L72",
-      "weight": 1.0
-    },
-    {
-      "source": "cmd_store_clean",
-      "target": "cmd_store_load",
-      "relation": "calls",
-      "_origin": "ast",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "context": "call",
-      "source_file": "cmd/store.go",
-      "source_location": "L126",
-      "weight": 1.0
-    },
-    {
-      "source": "cmd_store_clean",
-      "target": "cmd_store_save",
-      "relation": "calls",
-      "_origin": "ast",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "context": "call",
-      "source_file": "cmd/store.go",
-      "source_location": "L142",
-      "weight": 1.0
-    },
-    {
-      "source": "cmd_store_get",
-      "target": "cmd_store_load",
-      "relation": "calls",
-      "_origin": "ast",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "context": "call",
-      "source_file": "cmd/store.go",
-      "source_location": "L70",
-      "weight": 1.0
-    },
-    {
-      "source": "cmd_store_put",
-      "target": "cmd_store_save",
-      "relation": "calls",
-      "_origin": "ast",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "context": "call",
-      "source_file": "cmd/store.go",
-      "source_location": "L101",
-      "weight": 1.0
-    },
-    {
-      "source": "cmd_store_put",
-      "target": "cmd_store_load",
-      "relation": "calls",
-      "_origin": "ast",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "context": "call",
-      "source_file": "cmd/store.go",
-      "source_location": "L90",
-      "weight": 1.0
-    },
-    {
-      "source": "cmd_store_remove",
-      "target": "cmd_store_load",
-      "relation": "calls",
-      "_origin": "ast",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "context": "call",
-      "source_file": "cmd/store.go",
-      "source_location": "L108",
-      "weight": 1.0
-    },
-    {
-      "source": "cmd_store_remove",
-      "target": "cmd_store_save",
-      "relation": "calls",
-      "_origin": "ast",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "context": "call",
-      "source_file": "cmd/store.go",
-      "source_location": "L122",
       "weight": 1.0
     },
     {
@@ -1583,7 +1657,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "main_test.go",
-      "source_location": "L278",
+      "source_location": "L320",
       "weight": 1.0
     },
     {
@@ -1595,7 +1669,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "main_test.go",
-      "source_location": "L432",
+      "source_location": "L478",
       "weight": 1.0
     },
     {
@@ -1607,7 +1681,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "main_test.go",
-      "source_location": "L434",
+      "source_location": "L480",
       "weight": 1.0
     },
     {
@@ -1619,7 +1693,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "main_test.go",
-      "source_location": "L437",
+      "source_location": "L483",
       "weight": 1.0
     },
     {
@@ -1631,7 +1705,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "main_test.go",
-      "source_location": "L445",
+      "source_location": "L491",
       "weight": 1.0
     },
     {
@@ -1643,7 +1717,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "main_test.go",
-      "source_location": "L456",
+      "source_location": "L502",
       "weight": 1.0
     },
     {
@@ -1655,7 +1729,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "main_test.go",
-      "source_location": "L459",
+      "source_location": "L505",
       "weight": 1.0
     },
     {
@@ -1667,7 +1741,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "main_test.go",
-      "source_location": "L528",
+      "source_location": "L574",
       "weight": 1.0
     },
     {
@@ -1703,7 +1777,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "main_test.go",
-      "source_location": "L157",
+      "source_location": "L159",
       "weight": 1.0
     },
     {
@@ -1715,7 +1789,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "main_test.go",
-      "source_location": "L164",
+      "source_location": "L166",
       "weight": 1.0
     },
     {
@@ -1727,7 +1801,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "main_test.go",
-      "source_location": "L584",
+      "source_location": "L696",
       "weight": 1.0
     },
     {
@@ -1739,7 +1813,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "main_test.go",
-      "source_location": "L185",
+      "source_location": "L187",
       "weight": 1.0
     },
     {
@@ -1751,7 +1825,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "main_test.go",
-      "source_location": "L188",
+      "source_location": "L190",
       "weight": 1.0
     },
     {
@@ -1763,7 +1837,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "main_test.go",
-      "source_location": "L190",
+      "source_location": "L192",
       "weight": 1.0
     },
     {
@@ -1775,7 +1849,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "main_test.go",
-      "source_location": "L246",
+      "source_location": "L288",
       "weight": 1.0
     },
     {
@@ -1787,7 +1861,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "main_test.go",
-      "source_location": "L249",
+      "source_location": "L291",
       "weight": 1.0
     },
     {
@@ -1799,11 +1873,11 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "main_test.go",
-      "source_location": "L252",
+      "source_location": "L294",
       "weight": 1.0
     },
     {
-      "source": "main_test_testinformationalverbs",
+      "source": "main_test_testhomerelativewarppoints",
       "target": "main_test_tempdir",
       "relation": "calls",
       "_origin": "ast",
@@ -1811,60 +1885,12 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "main_test.go",
-      "source_location": "L589",
+      "source_location": "L215",
       "weight": 1.0
     },
     {
-      "source": "main_test_testinformationalverbs",
-      "target": "main_test_runwd",
-      "relation": "calls",
-      "_origin": "ast",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "context": "call",
-      "source_file": "main_test.go",
-      "source_location": "L592",
-      "weight": 1.0
-    },
-    {
-      "source": "main_test_testlsverblistswarppointcontents",
-      "target": "main_test_tempdir",
-      "relation": "calls",
-      "_origin": "ast",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "context": "call",
-      "source_file": "main_test.go",
-      "source_location": "L204",
-      "weight": 1.0
-    },
-    {
-      "source": "main_test_testlsverblistswarppointcontents",
+      "source": "main_test_testhomerelativewarppoints",
       "target": "main_test_writewarpconfig",
-      "relation": "calls",
-      "_origin": "ast",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "context": "call",
-      "source_file": "main_test.go",
-      "source_location": "L209",
-      "weight": 1.0
-    },
-    {
-      "source": "main_test_testlsverblistswarppointcontents",
-      "target": "main_test_runwd",
-      "relation": "calls",
-      "_origin": "ast",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "context": "call",
-      "source_file": "main_test.go",
-      "source_location": "L211",
-      "weight": 1.0
-    },
-    {
-      "source": "main_test_testopenverbusesplatformopener",
-      "target": "main_test_tempdir",
       "relation": "calls",
       "_origin": "ast",
       "confidence": "EXTRACTED",
@@ -1875,6 +1901,90 @@
       "weight": 1.0
     },
     {
+      "source": "main_test_testhomerelativewarppoints",
+      "target": "main_test_runwd",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "main_test.go",
+      "source_location": "L224",
+      "weight": 1.0
+    },
+    {
+      "source": "main_test_testinformationalverbs",
+      "target": "main_test_tempdir",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "main_test.go",
+      "source_location": "L701",
+      "weight": 1.0
+    },
+    {
+      "source": "main_test_testinformationalverbs",
+      "target": "main_test_runwd",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "main_test.go",
+      "source_location": "L704",
+      "weight": 1.0
+    },
+    {
+      "source": "main_test_testlsverblistswarppointcontents",
+      "target": "main_test_tempdir",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "main_test.go",
+      "source_location": "L246",
+      "weight": 1.0
+    },
+    {
+      "source": "main_test_testlsverblistswarppointcontents",
+      "target": "main_test_writewarpconfig",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "main_test.go",
+      "source_location": "L251",
+      "weight": 1.0
+    },
+    {
+      "source": "main_test_testlsverblistswarppointcontents",
+      "target": "main_test_runwd",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "main_test.go",
+      "source_location": "L253",
+      "weight": 1.0
+    },
+    {
+      "source": "main_test_testopenverbusesplatformopener",
+      "target": "main_test_tempdir",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "main_test.go",
+      "source_location": "L263",
+      "weight": 1.0
+    },
+    {
       "source": "main_test_testopenverbusesplatformopener",
       "target": "main_test_writewarpconfig",
       "relation": "calls",
@@ -1883,7 +1993,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "main_test.go",
-      "source_location": "L229",
+      "source_location": "L271",
       "weight": 1.0
     },
     {
@@ -1895,7 +2005,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "main_test.go",
-      "source_location": "L231",
+      "source_location": "L273",
       "weight": 1.0
     },
     {
@@ -1907,7 +2017,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "main_test.go",
-      "source_location": "L586",
+      "source_location": "L698",
       "weight": 1.0
     },
     {
@@ -1919,7 +2029,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "main_test.go",
-      "source_location": "L171",
+      "source_location": "L173",
       "weight": 1.0
     },
     {
@@ -1931,7 +2041,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "main_test.go",
-      "source_location": "L177",
+      "source_location": "L179",
       "weight": 1.0
     },
     {
@@ -1943,7 +2053,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "main_test.go",
-      "source_location": "L179",
+      "source_location": "L181",
       "weight": 1.0
     },
     {
@@ -1955,7 +2065,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "main_test.go",
-      "source_location": "L289",
+      "source_location": "L331",
       "weight": 1.0
     },
     {
@@ -1967,7 +2077,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "main_test.go",
-      "source_location": "L292",
+      "source_location": "L334",
       "weight": 1.0
     },
     {
@@ -1979,7 +2089,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "main_test.go",
-      "source_location": "L296",
+      "source_location": "L338",
       "weight": 1.0
     },
     {
@@ -1991,7 +2101,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "main_test.go",
-      "source_location": "L114",
+      "source_location": "L116",
       "weight": 1.0
     },
     {
@@ -2003,7 +2113,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "main_test.go",
-      "source_location": "L118",
+      "source_location": "L120",
       "weight": 1.0
     },
     {
@@ -2027,7 +2137,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "main_test.go",
-      "source_location": "L585",
+      "source_location": "L697",
       "weight": 1.0
     },
     {
@@ -2039,7 +2149,19 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "main_test.go",
-      "source_location": "L332",
+      "source_location": "L374",
+      "weight": 1.0
+    },
+    {
+      "source": "cmd_show",
+      "target": "cmd_show_samedir",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "cmd/show.go",
+      "source_location": "L75",
       "weight": 1.0
     },
     {
@@ -2051,7 +2173,7 @@
       "confidence_score": 1.0,
       "context": "field",
       "source_file": "main_test.go",
-      "source_location": "L367",
+      "source_location": "L410",
       "weight": 1.0
     },
     {
@@ -2644,19 +2766,7 @@
     },
     {
       "source": "cmd_store",
-      "target": "go_pkg_strings",
-      "relation": "imports_from",
-      "_origin": "ast",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "context": "import",
-      "source_file": "cmd/store.go",
-      "source_location": "L10",
-      "weight": 1.0
-    },
-    {
-      "source": "cmd_store",
-      "target": "go_pkg_bufio",
+      "target": "go_pkg_errors",
       "relation": "imports_from",
       "_origin": "ast",
       "confidence": "EXTRACTED",
@@ -2668,7 +2778,7 @@
     },
     {
       "source": "cmd_store",
-      "target": "go_pkg_errors",
+      "target": "go_pkg_fmt",
       "relation": "imports_from",
       "_origin": "ast",
       "confidence": "EXTRACTED",
@@ -2680,7 +2790,7 @@
     },
     {
       "source": "cmd_store",
-      "target": "go_pkg_fmt",
+      "target": "go_pkg_io_fs",
       "relation": "imports_from",
       "_origin": "ast",
       "confidence": "EXTRACTED",
@@ -2692,7 +2802,7 @@
     },
     {
       "source": "cmd_store",
-      "target": "go_pkg_io_fs",
+      "target": "go_pkg_os",
       "relation": "imports_from",
       "_origin": "ast",
       "confidence": "EXTRACTED",
@@ -2704,7 +2814,7 @@
     },
     {
       "source": "cmd_store",
-      "target": "go_pkg_os",
+      "target": "go_pkg_path_filepath",
       "relation": "imports_from",
       "_origin": "ast",
       "confidence": "EXTRACTED",
@@ -2716,7 +2826,7 @@
     },
     {
       "source": "cmd_store",
-      "target": "go_pkg_path_filepath",
+      "target": "go_pkg_strings",
       "relation": "imports_from",
       "_origin": "ast",
       "confidence": "EXTRACTED",
@@ -2724,6 +2834,66 @@
       "context": "import",
       "source_file": "cmd/store.go",
       "source_location": "L9",
+      "weight": 1.0
+    },
+    {
+      "source": "cmd_store_fuzz_test",
+      "target": "go_pkg_os",
+      "relation": "imports_from",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "import",
+      "source_file": "cmd/store_fuzz_test.go",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "cmd_store_fuzz_test",
+      "target": "go_pkg_path_filepath",
+      "relation": "imports_from",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "import",
+      "source_file": "cmd/store_fuzz_test.go",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "cmd_store_fuzz_test",
+      "target": "go_pkg_slices",
+      "relation": "imports_from",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "import",
+      "source_file": "cmd/store_fuzz_test.go",
+      "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "cmd_store_fuzz_test",
+      "target": "go_pkg_strings",
+      "relation": "imports_from",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "import",
+      "source_file": "cmd/store_fuzz_test.go",
+      "source_location": "L7",
+      "weight": 1.0
+    },
+    {
+      "source": "cmd_store_fuzz_test",
+      "target": "go_pkg_testing",
+      "relation": "imports_from",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "import",
+      "source_file": "cmd/store_fuzz_test.go",
+      "source_location": "L8",
       "weight": 1.0
     },
     {
@@ -3244,6 +3414,18 @@
     },
     {
       "source": "main_test",
+      "target": "cmd_store_fuzz_test",
+      "relation": "imports_from",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "import",
+      "source_file": "main_test.go",
+      "source_location": "L13",
+      "weight": 1.0
+    },
+    {
+      "source": "main_test",
       "target": "cmd_store_test",
       "relation": "imports_from",
       "_origin": "ast",
@@ -3419,7 +3601,55 @@
       "confidence_score": 1.0,
       "context": "parameter_type",
       "source_file": "cmd/show.go",
-      "source_location": "L71",
+      "source_location": "L75",
+      "weight": 1.0
+    },
+    {
+      "source": "cmd_store_fuzz_test_fuzzstoreload",
+      "target": "go_type_testing_f",
+      "relation": "references",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "parameter_type",
+      "source_file": "cmd/store_fuzz_test.go",
+      "source_location": "L56",
+      "weight": 1.0
+    },
+    {
+      "source": "cmd_store_fuzz_test_fuzzstoreputroundtrip",
+      "target": "go_type_testing_f",
+      "relation": "references",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "parameter_type",
+      "source_file": "cmd/store_fuzz_test.go",
+      "source_location": "L13",
+      "weight": 1.0
+    },
+    {
+      "source": "cmd_store_fuzz_test_teststoreloadslonglines",
+      "target": "go_type_testing_t",
+      "relation": "references",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "parameter_type",
+      "source_file": "cmd/store_fuzz_test.go",
+      "source_location": "L105",
+      "weight": 1.0
+    },
+    {
+      "source": "cmd_store_fuzz_test_teststorerejectslinebreaks",
+      "target": "go_type_testing_t",
+      "relation": "references",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "parameter_type",
+      "source_file": "cmd/store_fuzz_test.go",
+      "source_location": "L88",
       "weight": 1.0
     },
     {
@@ -3431,7 +3661,7 @@
       "confidence_score": 1.0,
       "context": "parameter_type",
       "source_file": "cmd/store.go",
-      "source_location": "L145",
+      "source_location": "L189",
       "weight": 1.0
     },
     {
@@ -3471,6 +3701,18 @@
       "weight": 1.0
     },
     {
+      "source": "cmd_store_test_teststoresavekeepssymlinkedconfig",
+      "target": "go_type_testing_t",
+      "relation": "references",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "parameter_type",
+      "source_file": "cmd/store_test.go",
+      "source_location": "L96",
+      "weight": 1.0
+    },
+    {
       "source": "main_test_completions",
       "target": "go_type_testing_t",
       "relation": "references",
@@ -3479,7 +3721,7 @@
       "confidence_score": 1.0,
       "context": "parameter_type",
       "source_file": "main_test.go",
-      "source_location": "L276",
+      "source_location": "L318",
       "weight": 1.0
     },
     {
@@ -3491,7 +3733,7 @@
       "confidence_score": 1.0,
       "context": "parameter_type",
       "source_file": "main_test.go",
-      "source_location": "L276",
+      "source_location": "L318",
       "weight": 1.0
     },
     {
@@ -3503,7 +3745,7 @@
       "confidence_score": 1.0,
       "context": "parameter_type",
       "source_file": "main_test.go",
-      "source_location": "L416",
+      "source_location": "L462",
       "weight": 1.0
     },
     {
@@ -3515,7 +3757,7 @@
       "confidence_score": 1.0,
       "context": "parameter_type",
       "source_file": "main_test.go",
-      "source_location": "L416",
+      "source_location": "L462",
       "weight": 1.0
     },
     {
@@ -3587,7 +3829,7 @@
       "confidence_score": 1.0,
       "context": "parameter_type",
       "source_file": "main_test.go",
-      "source_location": "L156",
+      "source_location": "L158",
       "weight": 1.0
     },
     {
@@ -3599,7 +3841,7 @@
       "confidence_score": 1.0,
       "context": "parameter_type",
       "source_file": "main_test.go",
-      "source_location": "L584",
+      "source_location": "L696",
       "weight": 1.0
     },
     {
@@ -3611,7 +3853,7 @@
       "confidence_score": 1.0,
       "context": "parameter_type",
       "source_file": "main_test.go",
-      "source_location": "L184",
+      "source_location": "L186",
       "weight": 1.0
     },
     {
@@ -3623,7 +3865,19 @@
       "confidence_score": 1.0,
       "context": "parameter_type",
       "source_file": "main_test.go",
-      "source_location": "L245",
+      "source_location": "L287",
+      "weight": 1.0
+    },
+    {
+      "source": "main_test_testhomerelativewarppoints",
+      "target": "go_type_testing_t",
+      "relation": "references",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "parameter_type",
+      "source_file": "main_test.go",
+      "source_location": "L214",
       "weight": 1.0
     },
     {
@@ -3635,7 +3889,7 @@
       "confidence_score": 1.0,
       "context": "parameter_type",
       "source_file": "main_test.go",
-      "source_location": "L588",
+      "source_location": "L700",
       "weight": 1.0
     },
     {
@@ -3647,7 +3901,7 @@
       "confidence_score": 1.0,
       "context": "parameter_type",
       "source_file": "main_test.go",
-      "source_location": "L203",
+      "source_location": "L245",
       "weight": 1.0
     },
     {
@@ -3659,7 +3913,7 @@
       "confidence_score": 1.0,
       "context": "parameter_type",
       "source_file": "main_test.go",
-      "source_location": "L216",
+      "source_location": "L258",
       "weight": 1.0
     },
     {
@@ -3671,7 +3925,7 @@
       "confidence_score": 1.0,
       "context": "parameter_type",
       "source_file": "main_test.go",
-      "source_location": "L586",
+      "source_location": "L698",
       "weight": 1.0
     },
     {
@@ -3683,7 +3937,7 @@
       "confidence_score": 1.0,
       "context": "parameter_type",
       "source_file": "main_test.go",
-      "source_location": "L170",
+      "source_location": "L172",
       "weight": 1.0
     },
     {
@@ -3695,7 +3949,7 @@
       "confidence_score": 1.0,
       "context": "parameter_type",
       "source_file": "main_test.go",
-      "source_location": "L288",
+      "source_location": "L330",
       "weight": 1.0
     },
     {
@@ -3707,7 +3961,7 @@
       "confidence_score": 1.0,
       "context": "parameter_type",
       "source_file": "main_test.go",
-      "source_location": "L113",
+      "source_location": "L115",
       "weight": 1.0
     },
     {
@@ -3731,7 +3985,7 @@
       "confidence_score": 1.0,
       "context": "parameter_type",
       "source_file": "main_test.go",
-      "source_location": "L585",
+      "source_location": "L697",
       "weight": 1.0
     },
     {
@@ -3743,7 +3997,7 @@
       "confidence_score": 1.0,
       "context": "parameter_type",
       "source_file": "main_test.go",
-      "source_location": "L330",
+      "source_location": "L372",
       "weight": 1.0
     },
     {
@@ -3755,7 +4009,7 @@
       "confidence_score": 1.0,
       "context": "parameter_type",
       "source_file": "main_test.go",
-      "source_location": "L312",
+      "source_location": "L354",
       "weight": 1.0
     },
     {
@@ -3767,7 +4021,7 @@
       "confidence_score": 1.0,
       "context": "parameter_type",
       "source_file": "main_test.go",
-      "source_location": "L106",
+      "source_location": "L108",
       "weight": 1.0
     },
     {
@@ -3795,6 +4049,18 @@
       "weight": 1.0
     },
     {
+      "source": "cmd_store_clean",
+      "target": "cmd_warppoint",
+      "relation": "references",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "return_type",
+      "source_file": "cmd/store.go",
+      "source_location": "L138",
+      "weight": 1.0
+    },
+    {
       "source": "cmd_store_load",
       "target": "cmd_warppoint",
       "relation": "references",
@@ -3803,7 +4069,43 @@
       "confidence_score": 1.0,
       "context": "return_type",
       "source_file": "cmd/store.go",
-      "source_location": "L32",
+      "source_location": "L45",
+      "weight": 1.0
+    },
+    {
+      "source": "cmd_clean",
+      "target": "go_type_github_com_spf13_cobra_command",
+      "relation": "references",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "variable_type",
+      "source_file": "cmd/clean.go",
+      "source_location": "L11",
+      "weight": 1.0
+    },
+    {
+      "source": "cmd_init",
+      "target": "go_type_github_com_spf13_cobra_command",
+      "relation": "references",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "variable_type",
+      "source_file": "cmd/init.go",
+      "source_location": "L10",
+      "weight": 1.0
+    },
+    {
+      "source": "cmd_show",
+      "target": "go_type_github_com_spf13_cobra_command",
+      "relation": "references",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "variable_type",
+      "source_file": "cmd/show.go",
+      "source_location": "L13",
       "weight": 1.0
     },
     {
@@ -3836,7 +4138,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "cmd/clean.go",
-      "source_location": "L31",
+      "source_location": "L43",
       "weight": 1.0
     },
     {
@@ -3858,7 +4160,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "cmd/init.go",
-      "source_location": "L138",
+      "source_location": "L159",
       "weight": 1.0
     },
     {
@@ -4023,18 +4325,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "cmd/show.go",
-      "source_location": "L64",
-      "weight": 1.0
-    },
-    {
-      "source": "cmd_show",
-      "target": "cmd_show_samedir",
-      "relation": "contains",
-      "_origin": "ast",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": "cmd/show.go",
-      "source_location": "L71",
+      "source_location": "L68",
       "weight": 1.0
     },
     {
@@ -4056,7 +4347,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "cmd/store.go",
-      "source_location": "L20",
+      "source_location": "L33",
       "weight": 1.0
     },
     {
@@ -4067,7 +4358,51 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "cmd/store.go",
-      "source_location": "L24",
+      "source_location": "L37",
+      "weight": 1.0
+    },
+    {
+      "source": "cmd_store_fuzz_test",
+      "target": "cmd_store_fuzz_test_teststoreloadslonglines",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "cmd/store_fuzz_test.go",
+      "source_location": "L105",
+      "weight": 1.0
+    },
+    {
+      "source": "cmd_store_fuzz_test",
+      "target": "cmd_store_fuzz_test_fuzzstoreputroundtrip",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "cmd/store_fuzz_test.go",
+      "source_location": "L13",
+      "weight": 1.0
+    },
+    {
+      "source": "cmd_store_fuzz_test",
+      "target": "cmd_store_fuzz_test_fuzzstoreload",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "cmd/store_fuzz_test.go",
+      "source_location": "L56",
+      "weight": 1.0
+    },
+    {
+      "source": "cmd_store_fuzz_test",
+      "target": "cmd_store_fuzz_test_teststorerejectslinebreaks",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "cmd/store_fuzz_test.go",
+      "source_location": "L88",
       "weight": 1.0
     },
     {
@@ -4104,6 +4439,17 @@
       "weight": 1.0
     },
     {
+      "source": "cmd_store_test",
+      "target": "cmd_store_test_teststoresavekeepssymlinkedconfig",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "cmd/store_test.go",
+      "source_location": "L96",
+      "weight": 1.0
+    },
+    {
       "source": "cmd_version",
       "target": "cmd_version_init",
       "relation": "contains",
@@ -4133,7 +4479,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "main_test.go",
-      "source_location": "L106",
+      "source_location": "L108",
       "weight": 1.0
     },
     {
@@ -4144,7 +4490,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "main_test.go",
-      "source_location": "L113",
+      "source_location": "L115",
       "weight": 1.0
     },
     {
@@ -4155,7 +4501,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "main_test.go",
-      "source_location": "L156",
+      "source_location": "L158",
       "weight": 1.0
     },
     {
@@ -4166,7 +4512,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "main_test.go",
-      "source_location": "L170",
+      "source_location": "L172",
       "weight": 1.0
     },
     {
@@ -4188,7 +4534,18 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "main_test.go",
-      "source_location": "L184",
+      "source_location": "L186",
+      "weight": 1.0
+    },
+    {
+      "source": "main_test",
+      "target": "main_test_testhomerelativewarppoints",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "main_test.go",
+      "source_location": "L214",
       "weight": 1.0
     },
     {
@@ -4199,7 +4556,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "main_test.go",
-      "source_location": "L203",
+      "source_location": "L245",
       "weight": 1.0
     },
     {
@@ -4210,7 +4567,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "main_test.go",
-      "source_location": "L216",
+      "source_location": "L258",
       "weight": 1.0
     },
     {
@@ -4221,7 +4578,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "main_test.go",
-      "source_location": "L245",
+      "source_location": "L287",
       "weight": 1.0
     },
     {
@@ -4232,7 +4589,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "main_test.go",
-      "source_location": "L276",
+      "source_location": "L318",
       "weight": 1.0
     },
     {
@@ -4243,7 +4600,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "main_test.go",
-      "source_location": "L288",
+      "source_location": "L330",
       "weight": 1.0
     },
     {
@@ -4254,7 +4611,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "main_test.go",
-      "source_location": "L312",
+      "source_location": "L354",
       "weight": 1.0
     },
     {
@@ -4265,18 +4622,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "main_test.go",
-      "source_location": "L330",
-      "weight": 1.0
-    },
-    {
-      "source": "main_test",
-      "target": "wd_shelladapter",
-      "relation": "contains",
-      "_origin": "ast",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": "main_test.go",
-      "source_location": "L360",
+      "source_location": "L372",
       "weight": 1.0
     },
     {
@@ -4292,24 +4638,13 @@
     },
     {
       "source": "main_test",
-      "target": "main_test_lastline",
+      "target": "wd_shelladapter",
       "relation": "contains",
       "_origin": "ast",
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "main_test.go",
-      "source_location": "L408",
-      "weight": 1.0
-    },
-    {
-      "source": "main_test",
-      "target": "main_test_runshellwrappersuite",
-      "relation": "contains",
-      "_origin": "ast",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": "main_test.go",
-      "source_location": "L416",
+      "source_location": "L402",
       "weight": 1.0
     },
     {
@@ -4325,46 +4660,24 @@
     },
     {
       "source": "main_test",
-      "target": "main_test_testbashwrappersuite",
+      "target": "main_test_lastline",
       "relation": "contains",
       "_origin": "ast",
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "main_test.go",
-      "source_location": "L584",
+      "source_location": "L454",
       "weight": 1.0
     },
     {
       "source": "main_test",
-      "target": "main_test_testzshwrappersuite",
+      "target": "main_test_runshellwrappersuite",
       "relation": "contains",
       "_origin": "ast",
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "main_test.go",
-      "source_location": "L585",
-      "weight": 1.0
-    },
-    {
-      "source": "main_test",
-      "target": "main_test_testpowershellwrappersuite",
-      "relation": "contains",
-      "_origin": "ast",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": "main_test.go",
-      "source_location": "L586",
-      "weight": 1.0
-    },
-    {
-      "source": "main_test",
-      "target": "main_test_testinformationalverbs",
-      "relation": "contains",
-      "_origin": "ast",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": "main_test.go",
-      "source_location": "L588",
+      "source_location": "L462",
       "weight": 1.0
     },
     {
@@ -4376,6 +4689,50 @@
       "confidence_score": 1.0,
       "source_file": "main_test.go",
       "source_location": "L60",
+      "weight": 1.0
+    },
+    {
+      "source": "main_test",
+      "target": "main_test_testbashwrappersuite",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "main_test.go",
+      "source_location": "L696",
+      "weight": 1.0
+    },
+    {
+      "source": "main_test",
+      "target": "main_test_testzshwrappersuite",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "main_test.go",
+      "source_location": "L697",
+      "weight": 1.0
+    },
+    {
+      "source": "main_test",
+      "target": "main_test_testpowershellwrappersuite",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "main_test.go",
+      "source_location": "L698",
+      "weight": 1.0
+    },
+    {
+      "source": "main_test",
+      "target": "main_test_testinformationalverbs",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "main_test.go",
+      "source_location": "L700",
       "weight": 1.0
     },
     {
@@ -4408,7 +4765,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "cmd/store.go",
-      "source_location": "L107",
+      "source_location": "L118",
       "weight": 1.0
     },
     {
@@ -4419,7 +4776,18 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "cmd/store.go",
-      "source_location": "L125",
+      "source_location": "L138",
+      "weight": 1.0
+    },
+    {
+      "source": "cmd_store",
+      "target": "cmd_store_resolvepath",
+      "relation": "method",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "cmd/store.go",
+      "source_location": "L170",
       "weight": 1.0
     },
     {
@@ -4430,7 +4798,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "cmd/store.go",
-      "source_location": "L145",
+      "source_location": "L189",
       "weight": 1.0
     },
     {
@@ -4441,7 +4809,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "cmd/store.go",
-      "source_location": "L32",
+      "source_location": "L45",
       "weight": 1.0
     },
     {
@@ -4452,7 +4820,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "cmd/store.go",
-      "source_location": "L69",
+      "source_location": "L75",
       "weight": 1.0
     },
     {
@@ -4463,7 +4831,318 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "cmd/store.go",
-      "source_location": "L82",
+      "source_location": "L88",
+      "weight": 1.0
+    },
+    {
+      "source": "cmd_warppoint",
+      "target": "cmd_warppoint_dir",
+      "relation": "method",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "cmd/store.go",
+      "source_location": "L21",
+      "weight": 1.0
+    },
+    {
+      "source": "cmd_clean",
+      "target": "cmd_store_newstore",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "INFERRED",
+      "confidence_score": 0.85,
+      "context": "call",
+      "source_file": "cmd/clean.go",
+      "source_location": "L16",
+      "weight": 1.0
+    },
+    {
+      "source": "cmd_init",
+      "target": "cmd_root_passthroughargs",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "INFERRED",
+      "confidence_score": 0.85,
+      "context": "call",
+      "source_file": "cmd/init.go",
+      "source_location": "L26",
+      "weight": 1.0
+    },
+    {
+      "source": "cmd_show",
+      "target": "cmd_root_getwarppoint",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "INFERRED",
+      "confidence_score": 0.85,
+      "context": "call",
+      "source_file": "cmd/show.go",
+      "source_location": "L20",
+      "weight": 1.0
+    },
+    {
+      "source": "cmd_show",
+      "target": "cmd_store_newstore",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "INFERRED",
+      "confidence_score": 0.85,
+      "context": "call",
+      "source_file": "cmd/show.go",
+      "source_location": "L28",
+      "weight": 1.0
+    },
+    {
+      "source": "cmd_store_clean",
+      "target": "cmd_store_load",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "INFERRED",
+      "confidence_score": 0.85,
+      "context": "call",
+      "source_file": "cmd/store.go",
+      "source_location": "L139",
+      "weight": 1.0
+    },
+    {
+      "source": "cmd_store_clean",
+      "target": "cmd_store_save",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "INFERRED",
+      "confidence_score": 0.85,
+      "context": "call",
+      "source_file": "cmd/store.go",
+      "source_location": "L162",
+      "weight": 1.0
+    },
+    {
+      "source": "cmd_store_fuzz_test_fuzzstoreload",
+      "target": "cmd_store_load",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "INFERRED",
+      "confidence_score": 0.85,
+      "context": "call",
+      "source_file": "cmd/store_fuzz_test.go",
+      "source_location": "L71",
+      "weight": 1.0
+    },
+    {
+      "source": "cmd_store_fuzz_test_fuzzstoreload",
+      "target": "cmd_store_save",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "INFERRED",
+      "confidence_score": 0.85,
+      "context": "call",
+      "source_file": "cmd/store_fuzz_test.go",
+      "source_location": "L75",
+      "weight": 1.0
+    },
+    {
+      "source": "cmd_store_fuzz_test_fuzzstoreputroundtrip",
+      "target": "cmd_store_save",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "INFERRED",
+      "confidence_score": 0.85,
+      "context": "call",
+      "source_file": "cmd/store_fuzz_test.go",
+      "source_location": "L30",
+      "weight": 1.0
+    },
+    {
+      "source": "cmd_store_fuzz_test_fuzzstoreputroundtrip",
+      "target": "cmd_store_put",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "INFERRED",
+      "confidence_score": 0.85,
+      "context": "call",
+      "source_file": "cmd/store_fuzz_test.go",
+      "source_location": "L35",
+      "weight": 1.0
+    },
+    {
+      "source": "cmd_store_fuzz_test_fuzzstoreputroundtrip",
+      "target": "cmd_store_load",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "INFERRED",
+      "confidence_score": 0.85,
+      "context": "call",
+      "source_file": "cmd/store_fuzz_test.go",
+      "source_location": "L44",
+      "weight": 1.0
+    },
+    {
+      "source": "cmd_store_fuzz_test_teststoreloadslonglines",
+      "target": "cmd_store_save",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "INFERRED",
+      "confidence_score": 0.85,
+      "context": "call",
+      "source_file": "cmd/store_fuzz_test.go",
+      "source_location": "L108",
+      "weight": 1.0
+    },
+    {
+      "source": "cmd_store_fuzz_test_teststoreloadslonglines",
+      "target": "cmd_store_load",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "INFERRED",
+      "confidence_score": 0.85,
+      "context": "call",
+      "source_file": "cmd/store_fuzz_test.go",
+      "source_location": "L111",
+      "weight": 1.0
+    },
+    {
+      "source": "cmd_store_fuzz_test_teststorerejectslinebreaks",
+      "target": "cmd_store_put",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "INFERRED",
+      "confidence_score": 0.85,
+      "context": "call",
+      "source_file": "cmd/store_fuzz_test.go",
+      "source_location": "L96",
+      "weight": 1.0
+    },
+    {
+      "source": "cmd_store_get",
+      "target": "cmd_store_load",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "INFERRED",
+      "confidence_score": 0.85,
+      "context": "call",
+      "source_file": "cmd/store.go",
+      "source_location": "L76",
+      "weight": 1.0
+    },
+    {
+      "source": "cmd_store_put",
+      "target": "cmd_store_load",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "INFERRED",
+      "confidence_score": 0.85,
+      "context": "call",
+      "source_file": "cmd/store.go",
+      "source_location": "L100",
+      "weight": 1.0
+    },
+    {
+      "source": "cmd_store_put",
+      "target": "cmd_store_save",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "INFERRED",
+      "confidence_score": 0.85,
+      "context": "call",
+      "source_file": "cmd/store.go",
+      "source_location": "L112",
+      "weight": 1.0
+    },
+    {
+      "source": "cmd_store_remove",
+      "target": "cmd_store_load",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "INFERRED",
+      "confidence_score": 0.85,
+      "context": "call",
+      "source_file": "cmd/store.go",
+      "source_location": "L119",
+      "weight": 1.0
+    },
+    {
+      "source": "cmd_store_remove",
+      "target": "cmd_store_save",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "INFERRED",
+      "confidence_score": 0.85,
+      "context": "call",
+      "source_file": "cmd/store.go",
+      "source_location": "L133",
+      "weight": 1.0
+    },
+    {
+      "source": "cmd_store_save",
+      "target": "cmd_store_resolvepath",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "INFERRED",
+      "confidence_score": 0.85,
+      "context": "call",
+      "source_file": "cmd/store.go",
+      "source_location": "L190",
+      "weight": 1.0
+    },
+    {
+      "source": "cmd_store_test_teststoreputreplacesexistingpoint",
+      "target": "cmd_store_put",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "INFERRED",
+      "confidence_score": 0.85,
+      "context": "call",
+      "source_file": "cmd/store_test.go",
+      "source_location": "L15",
+      "weight": 1.0
+    },
+    {
+      "source": "cmd_store_test_teststoreputreplacesexistingpoint",
+      "target": "cmd_store_load",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "INFERRED",
+      "confidence_score": 0.85,
+      "context": "call",
+      "source_file": "cmd/store_test.go",
+      "source_location": "L25",
+      "weight": 1.0
+    },
+    {
+      "source": "cmd_store_test_teststoreremoveandcleanwriteconsistentconfig",
+      "target": "cmd_store_save",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "INFERRED",
+      "confidence_score": 0.85,
+      "context": "call",
+      "source_file": "cmd/store_test.go",
+      "source_location": "L74",
+      "weight": 1.0
+    },
+    {
+      "source": "cmd_store_test_teststoreremoveandcleanwriteconsistentconfig",
+      "target": "cmd_store_clean",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "INFERRED",
+      "confidence_score": 0.85,
+      "context": "call",
+      "source_file": "cmd/store_test.go",
+      "source_location": "L80",
+      "weight": 1.0
+    },
+    {
+      "source": "cmd_store_test_teststoreremoveandcleanwriteconsistentconfig",
+      "target": "cmd_store_remove",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "INFERRED",
+      "confidence_score": 0.85,
+      "context": "call",
+      "source_file": "cmd/store_test.go",
+      "source_location": "L83",
       "weight": 1.0
     },
     {
@@ -4960,5 +5639,5 @@
       "source_file": "README.md"
     }
   ],
-  "built_at_commit": "7d221828c87d9a2cd130678886210d68182377b5"
+  "built_at_commit": "8e7051200ef508267e59ae9de44ec0ac6a7371b5"
 }
